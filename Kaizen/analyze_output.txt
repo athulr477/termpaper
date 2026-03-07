@@ -1,0 +1,60 @@
+Analyzing scrumer...                                            
+
+warning - Unused import: 'package:firebase_auth/firebase_auth.dart' - lib\core\router\app_router.dart:1:8 - unused_import
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\auth\data\models\user_model.dart:42:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\auth\data\models\user_model.dart:44:6 - invalid_annotation_target
+  error - Target of URI doesn't exist: '../data/models/project_model.dart' - lib\features\profile\domain\repositories\profile_repository.dart:1:8 - uri_does_not_exist
+warning - Unused import: 'package:firebase_auth/firebase_auth.dart' - lib\features\profile\presentation\screens\profile_screen.dart:1:8 - unused_import
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\projects\data\models\project_member_model.dart:27:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\projects\data\models\project_model.dart:44:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\projects\data\models\project_model.dart:46:6 - invalid_annotation_target
+  error - Target of URI doesn't exist: '../data/models/project_model.dart' - lib\features\projects\domain\repositories\project_repository.dart:1:8 - uri_does_not_exist
+  error - The name 'ProjectModel' isn't a type, so it can't be used as a type argument - lib\features\projects\domain\repositories\project_repository.dart:6:15 - non_type_as_type_argument
+  error - The name 'ProjectModel' isn't a type, so it can't be used as a type argument - lib\features\projects\domain\repositories\project_repository.dart:9:10 - non_type_as_type_argument
+  error - Undefined class 'ProjectModel' - lib\features\projects\domain\repositories\project_repository.dart:12:32 - undefined_class
+  error - Undefined class 'ProjectModel' - lib\features\projects\domain\repositories\project_repository.dart:15:30 - undefined_class
+  error - Undefined class 'ProjectMemberModel' - lib\features\projects\domain\repositories\project_repository.dart:21:46 - undefined_class
+warning - Unused import: '../../../auth/presentation/providers/auth_state_provider.dart' - lib\features\projects\presentation\providers\project_controller.dart:9:8 - unused_import
+warning - Unused import: '../../data/datasources/firebase_project_datasource.dart' - lib\features\projects\presentation\providers\project_controller.dart:10:8 - unused_import
+warning - Unused import: 'package:cloud_firestore/cloud_firestore.dart' - lib\features\projects\presentation\providers\project_list_provider.dart:1:8 - unused_import
+warning - Unused import: '../../../../core/constants/app_colors.dart' - lib\features\projects\presentation\screens\projects_screen.dart:4:8 - unused_import
+  error - The named parameter 'message' isn't defined - lib\features\projects\presentation\screens\projects_screen.dart:37:15 - undefined_named_parameter
+  error - Invalid constant value - lib\features\projects\presentation\widgets\project_qr_dialog.dart:59:29 - invalid_constant
+  error - There's no constant named 'roundedOuter' in 'QrEyeShape' - lib\features\projects\presentation\widgets\project_qr_dialog.dart:59:40 - undefined_enum_constant
+  error - Invalid constant value - lib\features\projects\presentation\widgets\project_qr_dialog.dart:63:36 - invalid_constant
+  error - There's no constant named 'roundedRect' in 'QrDataModuleShape' - lib\features\projects\presentation\widgets\project_qr_dialog.dart:63:54 - undefined_enum_constant
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\sprints\data\models\sprint_model.dart:38:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\sprints\data\models\sprint_model.dart:40:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\sprints\data\models\sprint_model.dart:42:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\sprints\data\models\sprint_model.dart:44:6 - invalid_annotation_target
+  error - Target of URI doesn't exist: '../data/models/sprint_model.dart' - lib\features\sprints\domain\repositories\sprint_repository.dart:1:8 - uri_does_not_exist
+  error - The name 'SprintModel' isn't a type, so it can't be used as a type argument - lib\features\sprints\domain\repositories\sprint_repository.dart:6:15 - non_type_as_type_argument
+  error - The name 'SprintModel' isn't a type, so it can't be used as a type argument - lib\features\sprints\domain\repositories\sprint_repository.dart:9:10 - non_type_as_type_argument
+  error - The name 'SprintModel' isn't a type, so it can't be used as a type argument - lib\features\sprints\domain\repositories\sprint_repository.dart:12:10 - non_type_as_type_argument
+  error - Undefined class 'SprintModel' - lib\features\sprints\domain\repositories\sprint_repository.dart:15:31 - undefined_class
+  error - Undefined class 'SprintModel' - lib\features\sprints\domain\repositories\sprint_repository.dart:18:29 - undefined_class
+warning - Unused import: '../../../tasks/data/models/task_model.dart' - lib\features\sprints\presentation\screens\sprint_report_screen.dart:6:8 - unused_import
+warning - Unused import: '../../../../core/constants/app_colors.dart' - lib\features\sprints\presentation\screens\sprint_screen.dart:4:8 - unused_import
+warning - Unused import: '../../../tasks/data/models/task_model.dart' - lib\features\sprints\presentation\screens\sprint_screen.dart:10:8 - unused_import
+  error - The named parameter 'message' isn't defined - lib\features\sprints\presentation\screens\sprint_screen.dart:51:21 - undefined_named_parameter
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\tasks\data\models\comment_model.dart:27:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\tasks\data\models\task_model.dart:42:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\tasks\data\models\task_model.dart:44:6 - invalid_annotation_target
+  error - Target of URI doesn't exist: '../data/models/task_model.dart' - lib\features\tasks\domain\repositories\task_repository.dart:1:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../data/models/comment_model.dart' - lib\features\tasks\domain\repositories\task_repository.dart:2:8 - uri_does_not_exist
+  error - The name 'TaskModel' isn't a type, so it can't be used as a type argument - lib\features\tasks\domain\repositories\task_repository.dart:7:15 - non_type_as_type_argument
+  error - The name 'TaskModel' isn't a type, so it can't be used as a type argument - lib\features\tasks\domain\repositories\task_repository.dart:10:10 - non_type_as_type_argument
+  error - Undefined class 'TaskModel' - lib\features\tasks\domain\repositories\task_repository.dart:13:29 - undefined_class
+  error - Undefined class 'TaskModel' - lib\features\tasks\domain\repositories\task_repository.dart:16:27 - undefined_class
+  error - The name 'CommentModel' isn't a type, so it can't be used as a type argument - lib\features\tasks\domain\repositories\task_repository.dart:28:15 - non_type_as_type_argument
+  error - Undefined class 'CommentModel' - lib\features\tasks\domain\repositories\task_repository.dart:31:27 - undefined_class
+warning - Unused import: '../../../auth/data/models/user_model.dart' - lib\features\tasks\presentation\providers\task_controller.dart:8:8 - unused_import
+warning - Unused import: '../../data/datasources/firebase_task_datasource.dart' - lib\features\tasks\presentation\providers\task_controller.dart:9:8 - unused_import
+warning - Unused import: '../../../../core/constants/app_colors.dart' - lib\features\tasks\presentation\screens\product_backlog_screen.dart:5:8 - unused_import
+warning - Unused import: '../../data/models/task_model.dart' - lib\features\tasks\presentation\screens\product_backlog_screen.dart:10:8 - unused_import
+  error - The named parameter 'message' isn't defined - lib\features\tasks\presentation\screens\product_backlog_screen.dart:67:21 - undefined_named_parameter
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\tasks\presentation\widgets\create_task_dialog.dart:63:15 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\tasks\presentation\widgets\edit_task_dialog.dart:63:15 - deprecated_member_use
+warning - Unused import: 'package:firebase_auth/firebase_auth.dart' - test\unit\error_handler_test.dart:3:8 - unused_import
+
+56 issues found. (ran in 7.0s)

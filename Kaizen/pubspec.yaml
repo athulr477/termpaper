@@ -1,0 +1,90 @@
+name: kaizen
+description: Scrum Project Management Mobile Application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Firebase Core
+  firebase_core: ^3.10.0
+  firebase_auth: ^5.3.3
+  cloud_firestore: ^5.5.2
+
+
+  # Google Sign In
+  google_sign_in: ^6.2.2
+
+  # Navigation
+  go_router: ^14.6.2
+
+  # Image Handling
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2
+
+  # QR Code
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^5.2.3
+
+  # UI Components
+  # UI Components
+  flutter_screenutil: ^5.9.3
+  google_fonts: ^6.2.1
+
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  timeago: ^3.7.0
+
+  # Code Generation
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # Icons
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.4
+  firebase_storage: ^12.4.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linting
+  flutter_lints: ^5.0.0
+
+  # Code Generation
+  build_runner: ^2.4.13
+  freezed: ^2.5.7
+  json_serializable: ^6.8.0
+  riverpod_generator: ^2.6.2
+
+  # Testing
+  mocktail: ^1.0.4
+  integration_test:
+    sdk: flutter
+
+  # App Icon
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+# App Icon Configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  adaptive_icon_background: "#2196F3"
+  adaptive_icon_foreground: "assets/icons/app_icon.png"

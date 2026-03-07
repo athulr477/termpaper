@@ -1,0 +1,17 @@
+Analyzing scrumer...                                            
+
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\auth\data\models\user_model.dart:42:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\auth\data\models\user_model.dart:44:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\projects\data\models\project_member_model.dart:27:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\projects\data\models\project_model.dart:44:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\projects\data\models\project_model.dart:46:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\sprints\data\models\sprint_model.dart:38:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\sprints\data\models\sprint_model.dart:40:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\sprints\data\models\sprint_model.dart:42:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\sprints\data\models\sprint_model.dart:44:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\tasks\data\models\comment_model.dart:27:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\tasks\data\models\task_model.dart:42:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\tasks\data\models\task_model.dart:44:6 - invalid_annotation_target
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\tasks\presentation\widgets\create_task_dialog.dart:63:15 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\tasks\presentation\widgets\edit_task_dialog.dart:63:15 - deprecated_member_use
+

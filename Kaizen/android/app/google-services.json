@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "447487973488",
+    "project_id": "kaizen-6a252",
+    "storage_bucket": "kaizen-6a252.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:447487973488:android:b2ac9d05b10a9bda187cb5",
+        "android_client_info": {
+          "package_name": "com.kaizen.kaizen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "447487973488-jgamdesml4i5cimosvshlbvliffu728k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2ziViXlDG8dOU3l1jCmJ8aJRr6E39J1I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "447487973488-jgamdesml4i5cimosvshlbvliffu728k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
