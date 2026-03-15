@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_strings.dart';
 import '../../data/models/project_model.dart';
@@ -46,7 +47,7 @@ class SprintInfoCard extends StatelessWidget {
                     const Spacer(),
                     TextButton(
                       onPressed: () {
-                        // Navigate to sprint screen - handled by router
+                        context.go('/projects/${project.id}/sprint');
                       },
                       child: const Text('View'),
                     ),

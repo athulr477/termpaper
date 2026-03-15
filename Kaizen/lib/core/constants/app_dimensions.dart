@@ -2,13 +2,13 @@
 class AppDimensions {
   AppDimensions._();
 
-  // Padding
+  // Padding — Golden Rule
   static const double paddingXS = 4.0;
   static const double paddingS = 8.0;
-  static const double paddingM = 12.0;
-  static const double paddingL = 16.0;
-  static const double paddingXL = 24.0;
-  static const double paddingXXL = 32.0;
+  static const double paddingM = 16.0;
+  static const double paddingL = 24.0;
+  static const double paddingXL = 32.0;
+  static const double paddingXXL = 40.0;
   static const double paddingXXXL = 48.0;
 
   // Margin
@@ -19,12 +19,12 @@ class AppDimensions {
   static const double marginXL = 24.0;
   static const double marginXXL = 32.0;
 
-  // Border Radius
-  static const double radiusXS = 4.0;
-  static const double radiusS = 8.0;
-  static const double radiusM = 12.0;
-  static const double radiusL = 16.0;
-  static const double radiusXL = 24.0;
+  // Border Radius — Zen rounded system
+  static const double radiusXS = 8.0;
+  static const double radiusS = 12.0;
+  static const double radiusM = 16.0;
+  static const double radiusL = 24.0;
+  static const double radiusXL = 32.0;
   static const double radiusCircular = 100.0;
 
   // Icon Sizes
@@ -36,8 +36,8 @@ class AppDimensions {
   static const double iconXXL = 64.0;
 
   // Button Heights
-  static const double buttonHeight = 52.0;
-  static const double buttonHeightSmall = 40.0;
+  static const double buttonHeight = 56.0;
+  static const double buttonHeightSmall = 44.0;
 
   // Avatar Sizes
   static const double avatarS = 32.0;
@@ -46,11 +46,11 @@ class AppDimensions {
   static const double avatarXL = 100.0;
 
   // Card
-  static const double cardElevation = 2.0;
-  static const double cardBorderRadius = 12.0;
+  static const double cardElevation = 0.0;
+  static const double cardBorderRadius = 24.0;
 
   // Input
-  static const double inputBorderRadius = 12.0;
+  static const double inputBorderRadius = 24.0;
   static const double inputHeight = 56.0;
 
   // App Bar

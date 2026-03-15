@@ -34,20 +34,25 @@ final currentUserProvider = FutureProvider<UserModel?>((ref) async {
 
   debugPrint('[currentUserProvider] Fetching Firestore doc for uid=${user.uid}');
 
-  final doc = await FirebaseFirestore.instance
-      .collection(FirebaseConstants.usersCollection)
-      .doc(user.uid)
-      .get();
+  try {
+    final doc = await FirebaseFirestore.instance
+        .collection(FirebaseConstants.usersCollection)
+        .doc(user.uid)
+        .get()
+        .timeout(const Duration(seconds: 10), onTimeout: () {
+      throw Exception('Network timeout fetching user profile.');
+    });
 
-  if (!doc.exists || doc.data() == null) {
-    debugPrint('[currentUserProvider] Firestore doc NOT FOUND for uid=${user.uid}');
-    return null;
+    if (!doc.exists || doc.data() == null) {
+      debugPrint('[currentUserProvider] Firestore doc NOT FOUND for uid=${user.uid}');
+      return null;
+    }
+
+    final userModel = UserModel.fromFirestore(doc);
+    debugPrint('[currentUserProvider] User loaded: uid=${userModel.id}');
+    return userModel;
+  } catch (e) {
+    debugPrint('[currentUserProvider] Error fetching user doc: $e');
+    return null; // Return null to route back to login on failure
   }
-
-  final userModel = UserModel.fromFirestore(doc);
-  debugPrint('[currentUserProvider] User loaded: uid=${userModel.id}, '
-      'userType=${userModel.userType.name}, '
-      'scrumRole=${userModel.scrumRole?.name}, '
-      'email=${userModel.email}');
-  return userModel;
 });

@@ -37,9 +37,8 @@ class ProjectDetailsScreen extends ConsumerWidget {
 
         final isCreator = project.creatorId == currentUserId;
         final isMember = project.members.any((m) => m.userId == currentUserId);
-        final currentMember = project.members
-            .where((m) => m.userId == currentUserId)
-            .firstOrNull;
+        final currentMember =
+            project.members.where((m) => m.userId == currentUserId).firstOrNull;
         final userRole = currentMember?.role;
         final canEdit = currentUserId != null &&
             PermissionHelper.canEditProject(project, currentUserId);
@@ -76,7 +75,8 @@ class ProjectDetailsScreen extends ConsumerWidget {
                       const PopupMenuItem(
                         value: 'leave',
                         child: ListTile(
-                          leading: Icon(Icons.exit_to_app, color: Colors.orange),
+                          leading:
+                              Icon(Icons.exit_to_app, color: Colors.orange),
                           title: Text(AppStrings.leaveProject),
                           contentPadding: EdgeInsets.zero,
                         ),
@@ -111,7 +111,8 @@ class ProjectDetailsScreen extends ConsumerWidget {
                             Expanded(
                               child: Text(
                                 project.title,
-                                style: Theme.of(context).textTheme.headlineSmall,
+                                style:
+                                    Theme.of(context).textTheme.headlineSmall,
                               ),
                             ),
                             Chip(
@@ -120,10 +121,10 @@ class ProjectDetailsScreen extends ConsumerWidget {
                                     ? AppStrings.workMode
                                     : AppStrings.personalMode,
                               ),
-                              backgroundColor:
-                                  project.mode == ProjectMode.work
-                                      ? AppColors.primaryBlue.withValues(alpha: 0.1)
-                                      : AppColors.accentGreen.withValues(alpha: 0.1),
+                              backgroundColor: project.mode == ProjectMode.work
+                                  ? AppColors.primaryBlue.withValues(alpha: 0.1)
+                                  : AppColors.accentGreen
+                                      .withValues(alpha: 0.1),
                             ),
                           ],
                         ),
@@ -183,7 +184,10 @@ class ProjectDetailsScreen extends ConsumerWidget {
                           const SizedBox(width: 8),
                           Text(
                             'Your Role: ${_getRoleDisplayName(userRole)}',
-                            style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                            style: Theme.of(context)
+                                .textTheme
+                                .bodyMedium
+                                ?.copyWith(
                                   fontWeight: FontWeight.w600,
                                   color: AppColors.primaryBlue,
                                 ),
@@ -293,6 +297,24 @@ class ProjectDetailsScreen extends ConsumerWidget {
                     },
                   ),
                 ),
+
+                const SizedBox(height: 8),
+
+                // Sprint History
+                Card(
+                  child: ListTile(
+                    leading: const CircleAvatar(
+                      backgroundColor: Color(0xFFF3E5F5),
+                      child: Icon(Icons.history, color: Colors.deepPurple),
+                    ),
+                    title: const Text('Sprint History'),
+                    subtitle: const Text('View past sprint reports'),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () {
+                      context.push('/projects/${project.id}/sprint/report');
+                    },
+                  ),
+                ),
               ],
             ),
           ),
@@ -389,9 +411,7 @@ class ProjectDetailsScreen extends ConsumerWidget {
           ),
           ElevatedButton(
             onPressed: () async {
-              await ref
-                  .read(projectControllerProvider.notifier)
-                  .updateProject(
+              await ref.read(projectControllerProvider.notifier).updateProject(
                     projectId: project.id,
                     title: titleController.text.trim(),
                     description: descController.text.trim(),

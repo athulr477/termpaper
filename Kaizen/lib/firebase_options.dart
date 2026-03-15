@@ -33,7 +33,6 @@ class DefaultFirebaseOptions {
     }
   }
 
-
   static const FirebaseOptions web = FirebaseOptions(
     apiKey: 'AIzaSyB58xMKG6Yk8LPYilk6LrTND-PvBfXGE44',
     appId: '1:447487973488:web:cf5f34bb0fe0bb74187cb5',
@@ -54,21 +53,23 @@ class DefaultFirebaseOptions {
 
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyC6Z4DJbZp-xoVw5YDG3b4Y8htFQWO45r8',
-    appId: '1:447487973488:ios:012067daa2a4ef47187cb5',
+    appId: '1:447487973488:ios:6466f90a7fe617f8187cb5',
     messagingSenderId: '447487973488',
     projectId: 'kaizen-6a252',
     storageBucket: 'kaizen-6a252.firebasestorage.app',
-    iosClientId: '447487973488-0ou9icdt8admo1kknafk0gc69l96fhki.apps.googleusercontent.com',
+    androidClientId: '447487973488-7mkqo250b6g3k47q63aj17h6a2mjsju0.apps.googleusercontent.com',
+    iosClientId: '447487973488-etfalkerguuudctlij7jea8mst3il22k.apps.googleusercontent.com',
     iosBundleId: 'com.kaizen.kaizen',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyC6Z4DJbZp-xoVw5YDG3b4Y8htFQWO45r8',
-    appId: '1:447487973488:ios:012067daa2a4ef47187cb5',
+    appId: '1:447487973488:ios:6466f90a7fe617f8187cb5',
     messagingSenderId: '447487973488',
     projectId: 'kaizen-6a252',
     storageBucket: 'kaizen-6a252.firebasestorage.app',
-    iosClientId: '447487973488-0ou9icdt8admo1kknafk0gc69l96fhki.apps.googleusercontent.com',
+    androidClientId: '447487973488-7mkqo250b6g3k47q63aj17h6a2mjsju0.apps.googleusercontent.com',
+    iosClientId: '447487973488-etfalkerguuudctlij7jea8mst3il22k.apps.googleusercontent.com',
     iosBundleId: 'com.kaizen.kaizen',
   );
 

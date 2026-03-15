@@ -4,7 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_strings.dart';
 import '../../../../core/widgets/empty_state_widget.dart';
-import '../../../../core/widgets/loading_indicator.dart';
+import '../../../../core/widgets/shimmer_loading.dart';
 import '../../../../core/widgets/error_widget.dart';
 import '../../../auth/presentation/providers/permission_provider.dart';
 import '../providers/task_controller.dart';
@@ -14,6 +14,7 @@ import '../widgets/task_tile.dart';
 import '../widgets/task_filter_chips.dart';
 import '../widgets/create_task_dialog.dart';
 import '../../../../core/services/smart_intelligence_service.dart';
+import '../../../ai/presentation/widgets/ai_assist_button.dart';
 
 /// Product backlog screen - shows tasks NOT in sprint
 class ProductBacklogScreen extends ConsumerWidget {
@@ -46,6 +47,31 @@ class ProductBacklogScreen extends ConsumerWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text(AppStrings.productBacklog),
+        actions: [
+          if (canManageTask)
+            Padding(
+              padding: const EdgeInsets.only(right: 8),
+              child: AiAssistButton(
+                label: 'AI Triage',
+                onPressed: () {
+                  // Toggle the 'Needs Attention' smart filter
+                  final current = ref.read(taskFilterProvider);
+                  ref.read(taskFilterProvider.notifier).state =
+                      current.copyWith(needsAttention: !current.needsAttention);
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(
+                      content: Text(
+                        current.needsAttention
+                            ? 'AI filter cleared'
+                            : '✨ Showing tasks that need attention',
+                      ),
+                      duration: const Duration(seconds: 2),
+                    ),
+                  );
+                },
+              ),
+            ),
+        ],
       ),
       body: Column(
         children: [
@@ -72,9 +98,8 @@ class ProductBacklogScreen extends ConsumerWidget {
                 }
                 if (filter.assignedToMe) {
                   final uid = FirebaseAuth.instance.currentUser?.uid;
-                  filtered = filtered
-                      .where((t) => t.assignedToUserId == uid)
-                      .toList();
+                  filtered =
+                      filtered.where((t) => t.assignedToUserId == uid).toList();
                 }
                 if (filter.needsAttention) {
                   filtered = filtered
@@ -82,9 +107,8 @@ class ProductBacklogScreen extends ConsumerWidget {
                       .toList();
                 }
                 if (filter.unestimated) {
-                  filtered = filtered
-                      .where((t) => t.storyPoints == null)
-                      .toList();
+                  filtered =
+                      filtered.where((t) => t.storyPoints == null).toList();
                 }
 
                 if (filtered.isEmpty) {
@@ -156,11 +180,10 @@ class ProductBacklogScreen extends ConsumerWidget {
                   ),
                 );
               },
-              loading: () => const LoadingIndicator(),
+              loading: () => const ShimmerCardList(),
               error: (e, _) => AppErrorWidget(
                 message: e.toString(),
-                onRetry: () =>
-                    ref.invalidate(backlogTasksProvider(projectId)),
+                onRetry: () => ref.invalidate(backlogTasksProvider(projectId)),
               ),
             ),
           ),

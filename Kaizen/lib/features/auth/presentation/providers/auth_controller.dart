@@ -161,7 +161,7 @@ class AuthController extends AsyncNotifier<void> {
     try {
       final googleSignIn = GoogleSignIn(
         serverClientId:
-            '799789394566-mr5ueh0gg22jamgs4n09rcac14sfo4mg.apps.googleusercontent.com',
+            '447487973488-jgamdesml4i5cimosvshlbvliffu728k.apps.googleusercontent.com',
       );
 
       final GoogleSignInAccount? googleUser = await googleSignIn.signIn();
@@ -387,7 +387,7 @@ class AuthController extends AsyncNotifier<void> {
     try {
       await FirebaseAuth.instance.signOut();
       await GoogleSignIn(
-        serverClientId: '799789394566-mr5ueh0gg22jamgs4n09rcac14sfo4mg.apps.googleusercontent.com',
+        serverClientId: '447487973488-jgamdesml4i5cimosvshlbvliffu728k.apps.googleusercontent.com',
       ).signOut();
 
       // Invalidate all user-scoped providers to prevent stale data

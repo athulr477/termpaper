@@ -2,12 +2,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_strings.dart';
+import '../../../../core/constants/app_colors.dart';
 import '../../../../core/router/route_constants.dart';
 import '../../../../core/theme/theme_provider.dart';
 import '../../../../core/utils/permission_helper.dart';
 import '../../../auth/data/models/user_model.dart';
 import '../../../../core/widgets/empty_state_widget.dart';
 import '../../../../core/widgets/loading_indicator.dart';
+import '../../../../core/widgets/shimmer_loading.dart';
 import '../../../../core/widgets/error_widget.dart';
 import '../../../auth/presentation/providers/auth_controller.dart';
 import '../../../auth/presentation/providers/auth_state_provider.dart';
@@ -137,7 +139,24 @@ class ProjectsScreen extends ConsumerWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text(AppStrings.myProjects),
+        title: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              _getGreetingText(user.name),
+              style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+            Text(
+              'Your projects are breathing.',
+              style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                color: AppColors.textSecondary,
+              ),
+            ),
+          ],
+        ),
+        centerTitle: false,
         actions: [
           // Theme toggle
           IconButton(
@@ -193,7 +212,7 @@ class ProjectsScreen extends ConsumerWidget {
             ),
           );
         },
-        loading: () => const LoadingIndicator(),
+        loading: () => const ShimmerCardList(),
         error: (e, _) => AppErrorWidget(
           message: e.toString(),
           onRetry: () => ref.invalidate(projectListProvider),
@@ -208,4 +227,15 @@ class ProjectsScreen extends ConsumerWidget {
           : null,
     );
   }
+}
+
+/// Returns a time-aware greeting optionally including the user's first name.
+String _getGreetingText(String name) {
+  final hour = DateTime.now().hour;
+  final greeting = hour < 12
+      ? 'Good Morning'
+      : hour < 17
+          ? 'Good Afternoon'
+          : 'Good Evening';
+  return name.isNotEmpty ? '$greeting, $name.' : '$greeting.';
 }

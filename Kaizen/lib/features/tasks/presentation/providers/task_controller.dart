@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:uuid/uuid.dart';
 import '../../../../core/constants/firebase_constants.dart';
@@ -120,6 +121,7 @@ class TaskController extends AsyncNotifier<void> {
       );
 
       await datasource.updateTask(updated);
+      HapticFeedback.lightImpact();
       state = const AsyncData(null);
       return true;
     } catch (e) {

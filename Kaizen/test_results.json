@@ -1,0 +1,768 @@
+{"protocolVersion":"0.1.1","runnerVersion":null,"pid":11908,"type":"start","time":0}
+{"suite":{"id":0,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"suite","time":0}
+{"test":{"id":1,"name":"loading C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart","suiteID":0,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":1}
+{"suite":{"id":2,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"suite","time":9}
+{"test":{"id":3,"name":"loading C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart","suiteID":2,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":10}
+{"suite":{"id":4,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart"},"type":"suite","time":11}
+{"test":{"id":5,"name":"loading C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart","suiteID":4,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":11}
+{"suite":{"id":6,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"suite","time":12}
+{"test":{"id":7,"name":"loading C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart","suiteID":6,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":12}
+{"count":24,"time":14,"type":"allSuites"}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":1,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":1992}
+{"group":{"id":8,"suiteID":0,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":19,"line":null,"column":null,"url":null},"type":"group","time":1994}
+{"group":{"id":9,"suiteID":0,"parentID":8,"name":"DateTimeExtension","metadata":{"skip":false,"skipReason":null},"testCount":19,"line":5,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"group","time":1995}
+{"group":{"id":10,"suiteID":0,"parentID":9,"name":"DateTimeExtension formatted","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":6,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"group","time":1995}
+{"test":{"id":11,"name":"DateTimeExtension formatted formats date correctly","suiteID":0,"groupIDs":[8,9,10],"metadata":{"skip":false,"skipReason":null},"line":7,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":1995}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":11,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2058}
+{"group":{"id":12,"suiteID":0,"parentID":9,"name":"DateTimeExtension formattedWithTime","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":13,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"group","time":2059}
+{"test":{"id":13,"name":"DateTimeExtension formattedWithTime formats date and time correctly","suiteID":0,"groupIDs":[8,9,12],"metadata":{"skip":false,"skipReason":null},"line":14,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2059}
+{"testID":13,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2064}
+{"group":{"id":14,"suiteID":0,"parentID":9,"name":"DateTimeExtension shortFormatted","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":20,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"group","time":2064}
+{"test":{"id":15,"name":"DateTimeExtension shortFormatted formats short date correctly","suiteID":0,"groupIDs":[8,9,14],"metadata":{"skip":false,"skipReason":null},"line":21,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2065}
+{"testID":15,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2069}
+{"group":{"id":16,"suiteID":0,"parentID":9,"name":"DateTimeExtension isToday","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":27,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"group","time":2069}
+{"test":{"id":17,"name":"DateTimeExtension isToday returns true for today","suiteID":0,"groupIDs":[8,9,16],"metadata":{"skip":false,"skipReason":null},"line":28,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2069}
+{"testID":17,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2074}
+{"test":{"id":18,"name":"DateTimeExtension isToday returns false for yesterday","suiteID":0,"groupIDs":[8,9,16],"metadata":{"skip":false,"skipReason":null},"line":32,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2075}
+{"testID":18,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2080}
+{"test":{"id":19,"name":"DateTimeExtension isToday returns false for tomorrow","suiteID":0,"groupIDs":[8,9,16],"metadata":{"skip":false,"skipReason":null},"line":37,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2080}
+{"testID":19,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2084}
+{"group":{"id":20,"suiteID":0,"parentID":9,"name":"DateTimeExtension isPast","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":43,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"group","time":2084}
+{"test":{"id":21,"name":"DateTimeExtension isPast returns true for past date","suiteID":0,"groupIDs":[8,9,20],"metadata":{"skip":false,"skipReason":null},"line":44,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2084}
+{"testID":21,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2089}
+{"test":{"id":22,"name":"DateTimeExtension isPast returns false for future date","suiteID":0,"groupIDs":[8,9,20],"metadata":{"skip":false,"skipReason":null},"line":49,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2090}
+{"testID":22,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2094}
+{"group":{"id":23,"suiteID":0,"parentID":9,"name":"DateTimeExtension isFuture","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":55,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"group","time":2095}
+{"test":{"id":24,"name":"DateTimeExtension isFuture returns true for future date","suiteID":0,"groupIDs":[8,9,23],"metadata":{"skip":false,"skipReason":null},"line":56,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2095}
+{"testID":24,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2098}
+{"test":{"id":25,"name":"DateTimeExtension isFuture returns false for past date","suiteID":0,"groupIDs":[8,9,23],"metadata":{"skip":false,"skipReason":null},"line":61,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2099}
+{"testID":25,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2103}
+{"group":{"id":26,"suiteID":0,"parentID":9,"name":"DateTimeExtension startOfDay","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":67,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"group","time":2103}
+{"test":{"id":27,"name":"DateTimeExtension startOfDay returns midnight of the day","suiteID":0,"groupIDs":[8,9,26],"metadata":{"skip":false,"skipReason":null},"line":68,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2103}
+{"testID":27,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2108}
+{"group":{"id":28,"suiteID":0,"parentID":9,"name":"DateTimeExtension endOfDay","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":78,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"group","time":2109}
+{"test":{"id":29,"name":"DateTimeExtension endOfDay returns end of the day","suiteID":0,"groupIDs":[8,9,28],"metadata":{"skip":false,"skipReason":null},"line":79,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2109}
+{"testID":29,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2113}
+{"group":{"id":30,"suiteID":0,"parentID":9,"name":"DateTimeExtension daysFromNow","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":89,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"group","time":2114}
+{"test":{"id":31,"name":"DateTimeExtension daysFromNow returns positive for future date","suiteID":0,"groupIDs":[8,9,30],"metadata":{"skip":false,"skipReason":null},"line":90,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2114}
+{"testID":31,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2118}
+{"test":{"id":32,"name":"DateTimeExtension daysFromNow returns negative for past date","suiteID":0,"groupIDs":[8,9,30],"metadata":{"skip":false,"skipReason":null},"line":95,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2118}
+{"testID":32,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2122}
+{"group":{"id":33,"suiteID":0,"parentID":9,"name":"DateTimeExtension relativeTime","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":101,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"group","time":2122}
+{"test":{"id":34,"name":"DateTimeExtension relativeTime returns Just now for recent time","suiteID":0,"groupIDs":[8,9,33],"metadata":{"skip":false,"skipReason":null},"line":102,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2123}
+{"testID":34,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2126}
+{"test":{"id":35,"name":"DateTimeExtension relativeTime returns minutes ago","suiteID":0,"groupIDs":[8,9,33],"metadata":{"skip":false,"skipReason":null},"line":107,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2126}
+{"testID":35,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2130}
+{"test":{"id":36,"name":"DateTimeExtension relativeTime returns hours ago","suiteID":0,"groupIDs":[8,9,33],"metadata":{"skip":false,"skipReason":null},"line":112,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2131}
+{"testID":36,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2134}
+{"test":{"id":37,"name":"DateTimeExtension relativeTime returns days ago","suiteID":0,"groupIDs":[8,9,33],"metadata":{"skip":false,"skipReason":null},"line":117,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2134}
+{"testID":37,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2138}
+{"test":{"id":38,"name":"DateTimeExtension relativeTime returns formatted date for old dates","suiteID":0,"groupIDs":[8,9,33],"metadata":{"skip":false,"skipReason":null},"line":122,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart"},"type":"testStart","time":2139}
+{"testID":38,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2143}
+{"suite":{"id":39,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart"},"type":"suite","time":2180}
+{"test":{"id":40,"name":"loading C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart","suiteID":39,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":2180}
+{"testID":3,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2278}
+{"group":{"id":41,"suiteID":2,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":17,"line":null,"column":null,"url":null},"type":"group","time":2279}
+{"group":{"id":42,"suiteID":2,"parentID":41,"name":"DateFormatter","metadata":{"skip":false,"skipReason":null},"testCount":17,"line":5,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"group","time":2279}
+{"group":{"id":43,"suiteID":2,"parentID":42,"name":"DateFormatter formatDate","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":6,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"group","time":2279}
+{"test":{"id":44,"name":"DateFormatter formatDate formats date correctly","suiteID":2,"groupIDs":[41,42,43],"metadata":{"skip":false,"skipReason":null},"line":7,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2279}
+{"testID":44,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2317}
+{"test":{"id":45,"name":"DateFormatter formatDate formats different month","suiteID":2,"groupIDs":[41,42,43],"metadata":{"skip":false,"skipReason":null},"line":12,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2318}
+{"testID":45,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2322}
+{"group":{"id":46,"suiteID":2,"parentID":42,"name":"DateFormatter formatDateTime","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":18,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"group","time":2322}
+{"test":{"id":47,"name":"DateFormatter formatDateTime formats date and time correctly","suiteID":2,"groupIDs":[41,42,46],"metadata":{"skip":false,"skipReason":null},"line":19,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2322}
+{"testID":47,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2326}
+{"test":{"id":48,"name":"DateFormatter formatDateTime formats midnight correctly","suiteID":2,"groupIDs":[41,42,46],"metadata":{"skip":false,"skipReason":null},"line":24,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2326}
+{"testID":48,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2329}
+{"group":{"id":49,"suiteID":2,"parentID":42,"name":"DateFormatter formatShortDate","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":30,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"group","time":2329}
+{"test":{"id":50,"name":"DateFormatter formatShortDate formats short date correctly","suiteID":2,"groupIDs":[41,42,49],"metadata":{"skip":false,"skipReason":null},"line":31,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2329}
+{"testID":50,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2332}
+{"group":{"id":51,"suiteID":2,"parentID":42,"name":"DateFormatter formatTime","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":37,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"group","time":2333}
+{"test":{"id":52,"name":"DateFormatter formatTime formats time correctly","suiteID":2,"groupIDs":[41,42,51],"metadata":{"skip":false,"skipReason":null},"line":38,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2333}
+{"testID":52,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2336}
+{"test":{"id":53,"name":"DateFormatter formatTime formats midnight correctly","suiteID":2,"groupIDs":[41,42,51],"metadata":{"skip":false,"skipReason":null},"line":43,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2337}
+{"testID":53,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2340}
+{"group":{"id":54,"suiteID":2,"parentID":42,"name":"DateFormatter formatRemainingTime","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":49,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"group","time":2340}
+{"test":{"id":55,"name":"DateFormatter formatRemainingTime returns Expired for negative duration","suiteID":2,"groupIDs":[41,42,54],"metadata":{"skip":false,"skipReason":null},"line":50,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2341}
+{"testID":55,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2343}
+{"test":{"id":56,"name":"DateFormatter formatRemainingTime formats days and hours","suiteID":2,"groupIDs":[41,42,54],"metadata":{"skip":false,"skipReason":null},"line":57,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2344}
+{"testID":56,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2348}
+{"test":{"id":57,"name":"DateFormatter formatRemainingTime formats single day","suiteID":2,"groupIDs":[41,42,54],"metadata":{"skip":false,"skipReason":null},"line":64,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2349}
+{"testID":57,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2352}
+{"test":{"id":58,"name":"DateFormatter formatRemainingTime formats hours and minutes when less than a day","suiteID":2,"groupIDs":[41,42,54],"metadata":{"skip":false,"skipReason":null},"line":71,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2352}
+{"testID":58,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2357}
+{"test":{"id":59,"name":"DateFormatter formatRemainingTime formats single hour","suiteID":2,"groupIDs":[41,42,54],"metadata":{"skip":false,"skipReason":null},"line":79,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2358}
+{"testID":59,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2363}
+{"test":{"id":60,"name":"DateFormatter formatRemainingTime formats minutes only","suiteID":2,"groupIDs":[41,42,54],"metadata":{"skip":false,"skipReason":null},"line":87,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2363}
+{"testID":60,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2370}
+{"test":{"id":61,"name":"DateFormatter formatRemainingTime formats zero duration","suiteID":2,"groupIDs":[41,42,54],"metadata":{"skip":false,"skipReason":null},"line":94,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2371}
+{"testID":61,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2379}
+{"group":{"id":62,"suiteID":2,"parentID":42,"name":"DateFormatter daysBetween","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":102,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"group","time":2380}
+{"test":{"id":63,"name":"DateFormatter daysBetween returns correct number of days","suiteID":2,"groupIDs":[41,42,62],"metadata":{"skip":false,"skipReason":null},"line":103,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2380}
+{"testID":63,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2384}
+{"test":{"id":64,"name":"DateFormatter daysBetween returns 0 for same day","suiteID":2,"groupIDs":[41,42,62],"metadata":{"skip":false,"skipReason":null},"line":109,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2385}
+{"testID":64,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2389}
+{"test":{"id":65,"name":"DateFormatter daysBetween returns negative for reversed dates","suiteID":2,"groupIDs":[41,42,62],"metadata":{"skip":false,"skipReason":null},"line":114,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart"},"type":"testStart","time":2390}
+{"testID":65,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2394}
+{"suite":{"id":66,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart"},"type":"suite","time":2418}
+{"test":{"id":67,"name":"loading C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart","suiteID":66,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":2418}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":5,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2538}
+{"group":{"id":68,"suiteID":4,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":6,"line":null,"column":null,"url":null},"type":"group","time":2538}
+{"group":{"id":69,"suiteID":4,"parentID":68,"name":"ErrorHandler","metadata":{"skip":false,"skipReason":null},"testCount":6,"line":5,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart"},"type":"group","time":2538}
+{"test":{"id":70,"name":"ErrorHandler returns user-friendly message for wrong-password","suiteID":4,"groupIDs":[68,69],"metadata":{"skip":false,"skipReason":null},"line":6,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart"},"type":"testStart","time":2538}
+{"testID":70,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2567}
+{"test":{"id":71,"name":"ErrorHandler returns user-friendly message for user-not-found","suiteID":4,"groupIDs":[68,69],"metadata":{"skip":false,"skipReason":null},"line":14,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart"},"type":"testStart","time":2568}
+{"testID":71,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2572}
+{"test":{"id":72,"name":"ErrorHandler returns user-friendly message for email-already-in-use","suiteID":4,"groupIDs":[68,69],"metadata":{"skip":false,"skipReason":null},"line":22,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart"},"type":"testStart","time":2572}
+{"testID":72,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2576}
+{"test":{"id":73,"name":"ErrorHandler returns generic message for unknown error","suiteID":4,"groupIDs":[68,69],"metadata":{"skip":false,"skipReason":null},"line":29,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart"},"type":"testStart","time":2576}
+{"testID":73,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2578}
+{"test":{"id":74,"name":"ErrorHandler returns generic message for non-Exception error","suiteID":4,"groupIDs":[68,69],"metadata":{"skip":false,"skipReason":null},"line":34,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart"},"type":"testStart","time":2580}
+{"testID":74,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2583}
+{"test":{"id":75,"name":"ErrorHandler handles SocketException message","suiteID":4,"groupIDs":[68,69],"metadata":{"skip":false,"skipReason":null},"line":39,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart"},"type":"testStart","time":2583}
+{"testID":75,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2588}
+{"suite":{"id":76,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"suite","time":2618}
+{"test":{"id":77,"name":"loading C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart","suiteID":76,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":2619}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":7,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":2917}
+{"group":{"id":78,"suiteID":6,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":33,"line":null,"column":null,"url":null},"type":"group","time":2918}
+{"group":{"id":79,"suiteID":6,"parentID":78,"name":"getUserRole","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":47,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"group","time":2918}
+{"test":{"id":80,"name":"getUserRole returns role when user is a member","suiteID":6,"groupIDs":[78,79],"metadata":{"skip":false,"skipReason":null},"line":48,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":2918}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":80,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2946}
+{"test":{"id":81,"name":"getUserRole returns null when user is not a member","suiteID":6,"groupIDs":[78,79],"metadata":{"skip":false,"skipReason":null},"line":55,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":2947}
+{"testID":81,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2951}
+{"group":{"id":82,"suiteID":6,"parentID":78,"name":"isPersonalProject","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":64,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"group","time":2952}
+{"test":{"id":83,"name":"isPersonalProject returns true for personal mode","suiteID":6,"groupIDs":[78,82],"metadata":{"skip":false,"skipReason":null},"line":65,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":2952}
+{"testID":83,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2956}
+{"test":{"id":84,"name":"isPersonalProject returns false for work mode","suiteID":6,"groupIDs":[78,82],"metadata":{"skip":false,"skipReason":null},"line":73,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":2956}
+{"testID":84,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2960}
+{"group":{"id":85,"suiteID":6,"parentID":78,"name":"canCreateProject","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":82,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"group","time":2961}
+{"test":{"id":86,"name":"canCreateProject normal user can create project","suiteID":6,"groupIDs":[78,85],"metadata":{"skip":false,"skipReason":null},"line":83,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":2961}
+{"testID":86,"messageType":"print","message":"[PermissionHelper] canCreateProject: userType=normal, scrumRole=null ΓåÆ true","type":"print","time":2970}
+{"testID":86,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2970}
+{"test":{"id":87,"name":"canCreateProject scrum master can create project","suiteID":6,"groupIDs":[78,85],"metadata":{"skip":false,"skipReason":null},"line":87,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":2971}
+{"testID":87,"messageType":"print","message":"[PermissionHelper] canCreateProject: userType=scrumTeam, scrumRole=scrumMaster ΓåÆ true","type":"print","time":2975}
+{"testID":87,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2976}
+{"test":{"id":88,"name":"canCreateProject product owner cannot create project","suiteID":6,"groupIDs":[78,85],"metadata":{"skip":false,"skipReason":null},"line":96,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":2977}
+{"testID":88,"messageType":"print","message":"[PermissionHelper] canCreateProject: userType=scrumTeam, scrumRole=productOwner ΓåÆ false","type":"print","time":2980}
+{"testID":88,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2982}
+{"test":{"id":89,"name":"canCreateProject developer cannot create project","suiteID":6,"groupIDs":[78,85],"metadata":{"skip":false,"skipReason":null},"line":106,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":2982}
+{"testID":89,"messageType":"print","message":"[PermissionHelper] canCreateProject: userType=scrumTeam, scrumRole=developer ΓåÆ false","type":"print","time":2987}
+{"testID":89,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2987}
+{"group":{"id":90,"suiteID":6,"parentID":78,"name":"canDeleteProject","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":117,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"group","time":2987}
+{"test":{"id":91,"name":"canDeleteProject creator can delete personal project","suiteID":6,"groupIDs":[78,90],"metadata":{"skip":false,"skipReason":null},"line":118,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":2988}
+{"testID":91,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2991}
+{"test":{"id":92,"name":"canDeleteProject sole member can delete personal project","suiteID":6,"groupIDs":[78,90],"metadata":{"skip":false,"skipReason":null},"line":124,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":2992}
+{"testID":92,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":2996}
+{"test":{"id":93,"name":"canDeleteProject scrum master can delete work project","suiteID":6,"groupIDs":[78,90],"metadata":{"skip":false,"skipReason":null},"line":133,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":2997}
+{"testID":93,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3001}
+{"test":{"id":94,"name":"canDeleteProject developer cannot delete work project","suiteID":6,"groupIDs":[78,90],"metadata":{"skip":false,"skipReason":null},"line":141,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3002}
+{"testID":94,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3006}
+{"test":{"id":95,"name":"canDeleteProject creator can delete work project","suiteID":6,"groupIDs":[78,90],"metadata":{"skip":false,"skipReason":null},"line":150,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3007}
+{"testID":95,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3011}
+{"group":{"id":96,"suiteID":6,"parentID":78,"name":"canEditProject","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":161,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"group","time":3011}
+{"test":{"id":97,"name":"canEditProject any member can edit personal project","suiteID":6,"groupIDs":[78,96],"metadata":{"skip":false,"skipReason":null},"line":162,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3011}
+{"testID":97,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3015}
+{"test":{"id":98,"name":"canEditProject scrum master can edit work project","suiteID":6,"groupIDs":[78,96],"metadata":{"skip":false,"skipReason":null},"line":167,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3016}
+{"testID":98,"messageType":"print","message":"[PermissionHelper] canEditProject: mode=work, role=scrumMaster ΓåÆ true","type":"print","time":3020}
+{"testID":98,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3020}
+{"test":{"id":99,"name":"canEditProject developer cannot edit work project","suiteID":6,"groupIDs":[78,96],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3020}
+{"testID":99,"messageType":"print","message":"[PermissionHelper] canEditProject: mode=work, role=developer ΓåÆ false","type":"print","time":3023}
+{"testID":99,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3024}
+{"test":{"id":100,"name":"canEditProject product owner cannot edit work project","suiteID":6,"groupIDs":[78,96],"metadata":{"skip":false,"skipReason":null},"line":181,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3024}
+{"testID":100,"messageType":"print","message":"[PermissionHelper] canEditProject: mode=work, role=productOwner ΓåÆ false","type":"print","time":3028}
+{"testID":100,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3028}
+{"group":{"id":101,"suiteID":6,"parentID":78,"name":"canManageSprint","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":190,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"group","time":3029}
+{"test":{"id":102,"name":"canManageSprint any member can manage sprint in personal project","suiteID":6,"groupIDs":[78,101],"metadata":{"skip":false,"skipReason":null},"line":191,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3029}
+{"testID":102,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3033}
+{"test":{"id":103,"name":"canManageSprint scrum master can manage sprint in work project","suiteID":6,"groupIDs":[78,101],"metadata":{"skip":false,"skipReason":null},"line":196,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3033}
+{"testID":103,"messageType":"print","message":"[PermissionHelper] canManageSprint: mode=work, role=scrumMaster ΓåÆ true","type":"print","time":3036}
+{"testID":103,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3036}
+{"test":{"id":104,"name":"canManageSprint developer cannot manage sprint in work project","suiteID":6,"groupIDs":[78,101],"metadata":{"skip":false,"skipReason":null},"line":203,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3037}
+{"testID":104,"messageType":"print","message":"[PermissionHelper] canManageSprint: mode=work, role=developer ΓåÆ false","type":"print","time":3040}
+{"testID":104,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3041}
+{"test":{"id":105,"name":"canManageSprint product owner can manage sprint in work project","suiteID":6,"groupIDs":[78,101],"metadata":{"skip":false,"skipReason":null},"line":210,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3041}
+{"testID":105,"messageType":"print","message":"[PermissionHelper] canManageSprint: mode=work, role=productOwner ΓåÆ true","type":"print","time":3044}
+{"testID":105,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3045}
+{"group":{"id":106,"suiteID":6,"parentID":78,"name":"canManageTask","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":219,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"group","time":3045}
+{"test":{"id":107,"name":"canManageTask any member can manage task in personal project","suiteID":6,"groupIDs":[78,106],"metadata":{"skip":false,"skipReason":null},"line":220,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3045}
+{"testID":107,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3049}
+{"test":{"id":108,"name":"canManageTask product owner can manage task in work project","suiteID":6,"groupIDs":[78,106],"metadata":{"skip":false,"skipReason":null},"line":225,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3049}
+{"testID":108,"messageType":"print","message":"[PermissionHelper] canManageTask: mode=work, role=productOwner ΓåÆ true","type":"print","time":3053}
+{"testID":108,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3053}
+{"test":{"id":109,"name":"canManageTask scrum master can manage task in work project","suiteID":6,"groupIDs":[78,106],"metadata":{"skip":false,"skipReason":null},"line":232,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3054}
+{"testID":109,"messageType":"print","message":"[PermissionHelper] canManageTask: mode=work, role=scrumMaster ΓåÆ true","type":"print","time":3057}
+{"testID":109,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3057}
+{"test":{"id":110,"name":"canManageTask developer cannot manage task in work project","suiteID":6,"groupIDs":[78,106],"metadata":{"skip":false,"skipReason":null},"line":239,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3057}
+{"testID":110,"messageType":"print","message":"[PermissionHelper] canManageTask: mode=work, role=developer ΓåÆ false","type":"print","time":3060}
+{"testID":110,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3060}
+{"group":{"id":111,"suiteID":6,"parentID":78,"name":"canChangeTaskStatus","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":248,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"group","time":3061}
+{"test":{"id":112,"name":"canChangeTaskStatus any member can change status in personal project","suiteID":6,"groupIDs":[78,111],"metadata":{"skip":false,"skipReason":null},"line":249,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3061}
+{"testID":112,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3063}
+{"test":{"id":113,"name":"canChangeTaskStatus product owner can change status in work project","suiteID":6,"groupIDs":[78,111],"metadata":{"skip":false,"skipReason":null},"line":255,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3064}
+{"testID":113,"messageType":"print","message":"[PermissionHelper] canChangeTaskStatus: mode=work, role=productOwner ΓåÆ true","type":"print","time":3067}
+{"testID":113,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3068}
+{"test":{"id":114,"name":"canChangeTaskStatus developer can change status in work project","suiteID":6,"groupIDs":[78,111],"metadata":{"skip":false,"skipReason":null},"line":263,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3068}
+{"testID":114,"messageType":"print","message":"[PermissionHelper] canChangeTaskStatus: mode=work, role=developer ΓåÆ true","type":"print","time":3071}
+{"testID":114,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3072}
+{"test":{"id":115,"name":"canChangeTaskStatus scrum master cannot change task status in work project","suiteID":6,"groupIDs":[78,111],"metadata":{"skip":false,"skipReason":null},"line":271,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3072}
+{"testID":115,"messageType":"print","message":"[PermissionHelper] canChangeTaskStatus: mode=work, role=scrumMaster ΓåÆ true","type":"print","time":3090}
+{"testID":115,"error":"Expected: false\n  Actual: <true>\n","stackTrace":"package:matcher                                     expect\npackage:flutter_test/src/widget_tester.dart 473:18  expect\ntest\\unit\\permission_helper_test.dart 275:7         main.<fn>.<fn>\n","isFailure":true,"type":"error","time":3095}
+{"testID":115,"result":"failure","skipped":false,"hidden":false,"type":"testDone","time":3096}
+{"group":{"id":116,"suiteID":6,"parentID":78,"name":"canComment","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":281,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"group","time":3097}
+{"test":{"id":117,"name":"canComment any member can comment in personal project","suiteID":6,"groupIDs":[78,116],"metadata":{"skip":false,"skipReason":null},"line":282,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3097}
+{"testID":117,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3101}
+{"test":{"id":118,"name":"canComment product owner can comment in work project","suiteID":6,"groupIDs":[78,116],"metadata":{"skip":false,"skipReason":null},"line":287,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3102}
+{"testID":118,"messageType":"print","message":"[PermissionHelper] canComment: mode=work, role=productOwner ΓåÆ true","type":"print","time":3105}
+{"testID":118,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3106}
+{"test":{"id":119,"name":"canComment developer can comment in work project","suiteID":6,"groupIDs":[78,116],"metadata":{"skip":false,"skipReason":null},"line":294,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3106}
+{"testID":119,"messageType":"print","message":"[PermissionHelper] canComment: mode=work, role=developer ΓåÆ true","type":"print","time":3110}
+{"testID":119,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3111}
+{"test":{"id":120,"name":"canComment scrum master can comment in work project","suiteID":6,"groupIDs":[78,116],"metadata":{"skip":false,"skipReason":null},"line":301,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart"},"type":"testStart","time":3111}
+{"testID":120,"messageType":"print","message":"[PermissionHelper] canComment: mode=work, role=scrumMaster ΓåÆ true","type":"print","time":3115}
+{"testID":120,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3117}
+{"suite":{"id":121,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"suite","time":3140}
+{"test":{"id":122,"name":"loading C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart","suiteID":121,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":3140}
+{"testID":40,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3157}
+{"group":{"id":123,"suiteID":39,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":null,"column":null,"url":null},"type":"group","time":3157}
+{"group":{"id":124,"suiteID":39,"parentID":123,"name":"ProjectMemberModel","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":5,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart"},"type":"group","time":3157}
+{"test":{"id":125,"name":"ProjectMemberModel creates with required fields","suiteID":39,"groupIDs":[123,124],"metadata":{"skip":false,"skipReason":null},"line":6,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart"},"type":"testStart","time":3157}
+{"testID":125,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3183}
+{"test":{"id":126,"name":"ProjectMemberModel creates with optional fields","suiteID":39,"groupIDs":[123,124],"metadata":{"skip":false,"skipReason":null},"line":21,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart"},"type":"testStart","time":3183}
+{"testID":126,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3188}
+{"test":{"id":127,"name":"ProjectMemberModel serializes to JSON correctly","suiteID":39,"groupIDs":[123,124],"metadata":{"skip":false,"skipReason":null},"line":35,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart"},"type":"testStart","time":3188}
+{"testID":127,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3194}
+{"test":{"id":128,"name":"ProjectMemberModel deserializes from JSON correctly","suiteID":39,"groupIDs":[123,124],"metadata":{"skip":false,"skipReason":null},"line":51,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart"},"type":"testStart","time":3194}
+{"testID":128,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3206}
+{"test":{"id":129,"name":"ProjectMemberModel copyWith works correctly","suiteID":39,"groupIDs":[123,124],"metadata":{"skip":false,"skipReason":null},"line":66,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart"},"type":"testStart","time":3206}
+{"testID":129,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3210}
+{"suite":{"id":130,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"suite","time":3231}
+{"test":{"id":131,"name":"loading C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart","suiteID":130,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":3231}
+{"testID":67,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3370}
+{"group":{"id":132,"suiteID":66,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":6,"line":null,"column":null,"url":null},"type":"group","time":3371}
+{"group":{"id":133,"suiteID":66,"parentID":132,"name":"ProjectModel","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":6,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart"},"type":"group","time":3371}
+{"test":{"id":134,"name":"ProjectModel creates with required fields","suiteID":66,"groupIDs":[132,133],"metadata":{"skip":false,"skipReason":null},"line":7,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart"},"type":"testStart","time":3371}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":134,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3404}
+{"test":{"id":135,"name":"ProjectModel serializes to JSON correctly","suiteID":66,"groupIDs":[132,133],"metadata":{"skip":false,"skipReason":null},"line":28,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart"},"type":"testStart","time":3405}
+{"testID":135,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3410}
+{"test":{"id":136,"name":"ProjectModel deserializes from JSON correctly","suiteID":66,"groupIDs":[132,133],"metadata":{"skip":false,"skipReason":null},"line":45,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart"},"type":"testStart","time":3410}
+{"testID":136,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3421}
+{"test":{"id":137,"name":"ProjectModel copyWith works correctly","suiteID":66,"groupIDs":[132,133],"metadata":{"skip":false,"skipReason":null},"line":62,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart"},"type":"testStart","time":3421}
+{"testID":137,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3426}
+{"test":{"id":138,"name":"ProjectModel handles members list","suiteID":66,"groupIDs":[132,133],"metadata":{"skip":false,"skipReason":null},"line":77,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart"},"type":"testStart","time":3427}
+{"testID":138,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3429}
+{"group":{"id":139,"suiteID":66,"parentID":132,"name":"ProjectMode","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":100,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart"},"type":"group","time":3430}
+{"test":{"id":140,"name":"ProjectMode has correct values","suiteID":66,"groupIDs":[132,139],"metadata":{"skip":false,"skipReason":null},"line":101,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart"},"type":"testStart","time":3430}
+{"testID":140,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3433}
+{"suite":{"id":141,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart"},"type":"suite","time":3456}
+{"test":{"id":142,"name":"loading C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart","suiteID":141,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":3456}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":77,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":3864}
+{"group":{"id":143,"suiteID":76,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":25,"line":null,"column":null,"url":null},"type":"group","time":3865}
+{"group":{"id":144,"suiteID":76,"parentID":143,"name":"suggestAssignee","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":62,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"group","time":3865}
+{"test":{"id":145,"name":"suggestAssignee returns null when no members","suiteID":76,"groupIDs":[143,144],"metadata":{"skip":false,"skipReason":null},"line":63,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3865}
+{"testID":145,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3887}
+{"test":{"id":146,"name":"suggestAssignee returns the least-loaded member","suiteID":76,"groupIDs":[143,144],"metadata":{"skip":false,"skipReason":null},"line":72,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3887}
+{"testID":146,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3891}
+{"test":{"id":147,"name":"suggestAssignee prefers role-matching member for UI task","suiteID":76,"groupIDs":[143,144],"metadata":{"skip":false,"skipReason":null},"line":96,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3891}
+{"testID":147,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3893}
+{"test":{"id":148,"name":"suggestAssignee prefers scrum master for management task","suiteID":76,"groupIDs":[143,144],"metadata":{"skip":false,"skipReason":null},"line":110,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3893}
+{"testID":148,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3895}
+{"test":{"id":149,"name":"suggestAssignee prefers product owner for requirements task","suiteID":76,"groupIDs":[143,144],"metadata":{"skip":false,"skipReason":null},"line":124,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3896}
+{"testID":149,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3898}
+{"test":{"id":150,"name":"suggestAssignee weighs in-progress tasks more than to-do","suiteID":76,"groupIDs":[143,144],"metadata":{"skip":false,"skipReason":null},"line":138,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3898}
+{"testID":150,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3902}
+{"test":{"id":151,"name":"suggestAssignee ignores done tasks in workload","suiteID":76,"groupIDs":[143,144],"metadata":{"skip":false,"skipReason":null},"line":164,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3902}
+{"testID":151,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3906}
+{"group":{"id":152,"suiteID":76,"parentID":143,"name":"calculateVelocity","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":181,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"group","time":3906}
+{"test":{"id":153,"name":"calculateVelocity returns default 10 when no completed sprints","suiteID":76,"groupIDs":[143,152],"metadata":{"skip":false,"skipReason":null},"line":182,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3906}
+{"testID":153,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3909}
+{"test":{"id":154,"name":"calculateVelocity calculates average points from completed sprints","suiteID":76,"groupIDs":[143,152],"metadata":{"skip":false,"skipReason":null},"line":186,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3910}
+{"testID":154,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3915}
+{"test":{"id":155,"name":"calculateVelocity only counts done tasks","suiteID":76,"groupIDs":[143,152],"metadata":{"skip":false,"skipReason":null},"line":215,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3916}
+{"testID":155,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3919}
+{"test":{"id":156,"name":"calculateVelocity takes only last 3 sprints","suiteID":76,"groupIDs":[143,152],"metadata":{"skip":false,"skipReason":null},"line":235,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3920}
+{"testID":156,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3922}
+{"group":{"id":157,"suiteID":76,"parentID":143,"name":"suggestSprintBacklog","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":273,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"group","time":3923}
+{"test":{"id":158,"name":"suggestSprintBacklog returns empty when backlog is empty","suiteID":76,"groupIDs":[143,157],"metadata":{"skip":false,"skipReason":null},"line":274,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3923}
+{"testID":158,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3925}
+{"test":{"id":159,"name":"suggestSprintBacklog fills sprint up to velocity","suiteID":76,"groupIDs":[143,157],"metadata":{"skip":false,"skipReason":null},"line":282,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3926}
+{"testID":159,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3930}
+{"test":{"id":160,"name":"suggestSprintBacklog prioritizes high priority tasks","suiteID":76,"groupIDs":[143,157],"metadata":{"skip":false,"skipReason":null},"line":296,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3931}
+{"testID":160,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3936}
+{"test":{"id":161,"name":"suggestSprintBacklog skips unestimated tasks","suiteID":76,"groupIDs":[143,157],"metadata":{"skip":false,"skipReason":null},"line":310,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3937}
+{"testID":161,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3941}
+{"test":{"id":162,"name":"suggestSprintBacklog does not exceed velocity","suiteID":76,"groupIDs":[143,157],"metadata":{"skip":false,"skipReason":null},"line":325,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3942}
+{"testID":162,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3946}
+{"group":{"id":163,"suiteID":76,"parentID":143,"name":"estimateStoryPoints","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":341,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"group","time":3946}
+{"test":{"id":164,"name":"estimateStoryPoints returns 1 for simple tasks","suiteID":76,"groupIDs":[143,163],"metadata":{"skip":false,"skipReason":null},"line":342,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3946}
+{"testID":164,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3952}
+{"test":{"id":165,"name":"estimateStoryPoints returns higher points for complex tasks","suiteID":76,"groupIDs":[143,163],"metadata":{"skip":false,"skipReason":null},"line":350,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3953}
+{"testID":165,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3958}
+{"test":{"id":166,"name":"estimateStoryPoints returns medium points for UI tasks","suiteID":76,"groupIDs":[143,163],"metadata":{"skip":false,"skipReason":null},"line":358,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3958}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":166,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3972}
+{"test":{"id":167,"name":"estimateStoryPoints length factor increases complexity","suiteID":76,"groupIDs":[143,163],"metadata":{"skip":false,"skipReason":null},"line":366,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3972}
+{"testID":167,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3976}
+{"group":{"id":168,"suiteID":76,"parentID":143,"name":"needsAttention","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":380,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"group","time":3977}
+{"test":{"id":169,"name":"needsAttention returns true for old high-priority todo task","suiteID":76,"groupIDs":[143,168],"metadata":{"skip":false,"skipReason":null},"line":381,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3977}
+{"testID":169,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3982}
+{"test":{"id":170,"name":"needsAttention returns false for medium priority task","suiteID":76,"groupIDs":[143,168],"metadata":{"skip":false,"skipReason":null},"line":390,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3982}
+{"testID":170,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3987}
+{"test":{"id":171,"name":"needsAttention returns false for in-progress task","suiteID":76,"groupIDs":[143,168],"metadata":{"skip":false,"skipReason":null},"line":399,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3987}
+{"testID":171,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3990}
+{"test":{"id":172,"name":"needsAttention returns false for recent high-priority task","suiteID":76,"groupIDs":[143,168],"metadata":{"skip":false,"skipReason":null},"line":408,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3991}
+{"testID":172,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3994}
+{"test":{"id":173,"name":"needsAttention returns false for done task","suiteID":76,"groupIDs":[143,168],"metadata":{"skip":false,"skipReason":null},"line":417,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart"},"type":"testStart","time":3995}
+{"testID":173,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":3999}
+{"suite":{"id":174,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart"},"type":"suite","time":4021}
+{"test":{"id":175,"name":"loading C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart","suiteID":174,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":4022}
+{"testID":122,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":4228}
+{"group":{"id":176,"suiteID":121,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":12,"line":null,"column":null,"url":null},"type":"group","time":4228}
+{"group":{"id":177,"suiteID":121,"parentID":176,"name":"SprintModel","metadata":{"skip":false,"skipReason":null},"testCount":11,"line":5,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"group","time":4228}
+{"test":{"id":178,"name":"SprintModel creates with required fields","suiteID":121,"groupIDs":[176,177],"metadata":{"skip":false,"skipReason":null},"line":6,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"testStart","time":4228}
+{"testID":178,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4258}
+{"test":{"id":179,"name":"SprintModel serializes to JSON correctly","suiteID":121,"groupIDs":[176,177],"metadata":{"skip":false,"skipReason":null},"line":25,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"testStart","time":4259}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":179,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4273}
+{"test":{"id":180,"name":"SprintModel deserializes from JSON correctly","suiteID":121,"groupIDs":[176,177],"metadata":{"skip":false,"skipReason":null},"line":43,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"testStart","time":4273}
+{"testID":180,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4290}
+{"group":{"id":181,"suiteID":121,"parentID":177,"name":"SprintModel durationDays","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":62,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"group","time":4290}
+{"test":{"id":182,"name":"SprintModel durationDays calculates duration correctly","suiteID":121,"groupIDs":[176,177,181],"metadata":{"skip":false,"skipReason":null},"line":63,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"testStart","time":4290}
+{"testID":182,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4295}
+{"group":{"id":183,"suiteID":121,"parentID":177,"name":"SprintModel remainingDays","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":77,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"group","time":4296}
+{"test":{"id":184,"name":"SprintModel remainingDays returns 0 for past sprint","suiteID":121,"groupIDs":[176,177,183],"metadata":{"skip":false,"skipReason":null},"line":78,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"testStart","time":4296}
+{"testID":184,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4301}
+{"test":{"id":185,"name":"SprintModel remainingDays returns positive for future end date","suiteID":121,"groupIDs":[176,177,183],"metadata":{"skip":false,"skipReason":null},"line":91,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"testStart","time":4301}
+{"testID":185,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4306}
+{"group":{"id":186,"suiteID":121,"parentID":177,"name":"SprintModel isActive","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":105,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"group","time":4307}
+{"test":{"id":187,"name":"SprintModel isActive returns true when status is active","suiteID":121,"groupIDs":[176,177,186],"metadata":{"skip":false,"skipReason":null},"line":106,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"testStart","time":4307}
+{"testID":187,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4310}
+{"test":{"id":188,"name":"SprintModel isActive returns false when status is planning","suiteID":121,"groupIDs":[176,177,186],"metadata":{"skip":false,"skipReason":null},"line":120,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"testStart","time":4311}
+{"testID":188,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4313}
+{"group":{"id":189,"suiteID":121,"parentID":177,"name":"SprintModel isCompleted","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":135,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"group","time":4314}
+{"test":{"id":190,"name":"SprintModel isCompleted returns true when status is completed","suiteID":121,"groupIDs":[176,177,189],"metadata":{"skip":false,"skipReason":null},"line":136,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"testStart","time":4314}
+{"testID":190,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4318}
+{"test":{"id":191,"name":"SprintModel isCompleted returns false when status is active","suiteID":121,"groupIDs":[176,177,189],"metadata":{"skip":false,"skipReason":null},"line":150,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"testStart","time":4318}
+{"testID":191,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4322}
+{"test":{"id":192,"name":"SprintModel copyWith works correctly","suiteID":121,"groupIDs":[176,177],"metadata":{"skip":false,"skipReason":null},"line":165,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"testStart","time":4322}
+{"testID":192,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4327}
+{"group":{"id":193,"suiteID":121,"parentID":176,"name":"SprintStatus","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":187,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"group","time":4328}
+{"test":{"id":194,"name":"SprintStatus has correct values","suiteID":121,"groupIDs":[176,193],"metadata":{"skip":false,"skipReason":null},"line":188,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart"},"type":"testStart","time":4328}
+{"testID":194,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4335}
+{"suite":{"id":195,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"suite","time":4360}
+{"test":{"id":196,"name":"loading C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart","suiteID":195,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":4360}
+{"testID":131,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":4512}
+{"group":{"id":197,"suiteID":130,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":14,"line":null,"column":null,"url":null},"type":"group","time":4513}
+{"group":{"id":198,"suiteID":130,"parentID":197,"name":"StringExtension","metadata":{"skip":false,"skipReason":null},"testCount":14,"line":5,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"group","time":4513}
+{"group":{"id":199,"suiteID":130,"parentID":198,"name":"StringExtension capitalize","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":6,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"group","time":4513}
+{"test":{"id":200,"name":"StringExtension capitalize capitalizes first letter","suiteID":130,"groupIDs":[197,198,199],"metadata":{"skip":false,"skipReason":null},"line":7,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4513}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":200,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4558}
+{"test":{"id":201,"name":"StringExtension capitalize returns empty string for empty input","suiteID":130,"groupIDs":[197,198,199],"metadata":{"skip":false,"skipReason":null},"line":11,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4558}
+{"testID":201,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4561}
+{"test":{"id":202,"name":"StringExtension capitalize handles single character","suiteID":130,"groupIDs":[197,198,199],"metadata":{"skip":false,"skipReason":null},"line":15,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4562}
+{"testID":202,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4566}
+{"test":{"id":203,"name":"StringExtension capitalize handles already capitalized","suiteID":130,"groupIDs":[197,198,199],"metadata":{"skip":false,"skipReason":null},"line":19,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4566}
+{"testID":203,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4571}
+{"group":{"id":204,"suiteID":130,"parentID":198,"name":"StringExtension capitalizeWords","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":24,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"group","time":4571}
+{"test":{"id":205,"name":"StringExtension capitalizeWords capitalizes each word","suiteID":130,"groupIDs":[197,198,204],"metadata":{"skip":false,"skipReason":null},"line":25,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4571}
+{"testID":205,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4575}
+{"test":{"id":206,"name":"StringExtension capitalizeWords handles single word","suiteID":130,"groupIDs":[197,198,204],"metadata":{"skip":false,"skipReason":null},"line":29,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4575}
+{"testID":206,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4579}
+{"group":{"id":207,"suiteID":130,"parentID":198,"name":"StringExtension initials","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":34,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"group","time":4579}
+{"test":{"id":208,"name":"StringExtension initials returns initials for two words","suiteID":130,"groupIDs":[197,198,207],"metadata":{"skip":false,"skipReason":null},"line":35,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4580}
+{"testID":208,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4584}
+{"test":{"id":209,"name":"StringExtension initials returns single initial for one word","suiteID":130,"groupIDs":[197,198,207],"metadata":{"skip":false,"skipReason":null},"line":39,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4585}
+{"testID":209,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4588}
+{"test":{"id":210,"name":"StringExtension initials returns empty string for empty input","suiteID":130,"groupIDs":[197,198,207],"metadata":{"skip":false,"skipReason":null},"line":43,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4589}
+{"testID":210,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4592}
+{"test":{"id":211,"name":"StringExtension initials returns uppercase initials","suiteID":130,"groupIDs":[197,198,207],"metadata":{"skip":false,"skipReason":null},"line":47,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4592}
+{"testID":211,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4595}
+{"group":{"id":212,"suiteID":130,"parentID":198,"name":"StringExtension isValidEmail","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":52,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"group","time":4596}
+{"test":{"id":213,"name":"StringExtension isValidEmail returns true for valid email","suiteID":130,"groupIDs":[197,198,212],"metadata":{"skip":false,"skipReason":null},"line":53,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4596}
+{"testID":213,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4601}
+{"test":{"id":214,"name":"StringExtension isValidEmail returns false for invalid email","suiteID":130,"groupIDs":[197,198,212],"metadata":{"skip":false,"skipReason":null},"line":57,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4601}
+{"testID":214,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4605}
+{"group":{"id":215,"suiteID":130,"parentID":198,"name":"StringExtension truncate","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":63,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"group","time":4606}
+{"test":{"id":216,"name":"StringExtension truncate truncates long string","suiteID":130,"groupIDs":[197,198,215],"metadata":{"skip":false,"skipReason":null},"line":64,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4606}
+{"testID":216,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4609}
+{"test":{"id":217,"name":"StringExtension truncate does not truncate short string","suiteID":130,"groupIDs":[197,198,215],"metadata":{"skip":false,"skipReason":null},"line":68,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart"},"type":"testStart","time":4609}
+{"testID":217,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4612}
+{"suite":{"id":218,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"suite","time":4635}
+{"test":{"id":219,"name":"loading C:/projects/termpaper/Kaizen/test/unit/validators_test.dart","suiteID":218,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":4635}
+{"testID":142,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":4746}
+{"group":{"id":220,"suiteID":141,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":null,"column":null,"url":null},"type":"group","time":4746}
+{"group":{"id":221,"suiteID":141,"parentID":220,"name":"CommentModel","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":5,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart"},"type":"group","time":4747}
+{"test":{"id":222,"name":"CommentModel creates with required fields","suiteID":141,"groupIDs":[220,221],"metadata":{"skip":false,"skipReason":null},"line":6,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart"},"type":"testStart","time":4747}
+{"testID":222,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4773}
+{"test":{"id":223,"name":"CommentModel creates with optional photo URL","suiteID":141,"groupIDs":[220,221],"metadata":{"skip":false,"skipReason":null},"line":24,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart"},"type":"testStart","time":4774}
+{"testID":223,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4776}
+{"test":{"id":224,"name":"CommentModel serializes to JSON correctly","suiteID":141,"groupIDs":[220,221],"metadata":{"skip":false,"skipReason":null},"line":38,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart"},"type":"testStart","time":4777}
+{"testID":224,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4781}
+{"test":{"id":225,"name":"CommentModel deserializes from JSON correctly","suiteID":141,"groupIDs":[220,221],"metadata":{"skip":false,"skipReason":null},"line":55,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart"},"type":"testStart","time":4781}
+{"testID":225,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4790}
+{"test":{"id":226,"name":"CommentModel copyWith works correctly","suiteID":141,"groupIDs":[220,221],"metadata":{"skip":false,"skipReason":null},"line":71,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart"},"type":"testStart","time":4790}
+{"testID":226,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":4794}
+{"suite":{"id":227,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/widget/auth/choose_registration_screen_test.dart"},"type":"suite","time":4816}
+{"test":{"id":228,"name":"loading C:/projects/termpaper/Kaizen/test/widget/auth/choose_registration_screen_test.dart","suiteID":227,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":4816}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":175,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":5033}
+{"group":{"id":229,"suiteID":174,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":null,"column":null,"url":null},"type":"group","time":5033}
+{"group":{"id":230,"suiteID":174,"parentID":229,"name":"TaskModel","metadata":{"skip":false,"skipReason":null},"testCount":5,"line":5,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart"},"type":"group","time":5033}
+{"test":{"id":231,"name":"TaskModel creates with required fields","suiteID":174,"groupIDs":[229,230],"metadata":{"skip":false,"skipReason":null},"line":6,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart"},"type":"testStart","time":5033}
+{"testID":231,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5060}
+{"test":{"id":232,"name":"TaskModel creates with all fields","suiteID":174,"groupIDs":[229,230],"metadata":{"skip":false,"skipReason":null},"line":28,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart"},"type":"testStart","time":5061}
+{"testID":232,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5064}
+{"test":{"id":233,"name":"TaskModel serializes to JSON correctly","suiteID":174,"groupIDs":[229,230],"metadata":{"skip":false,"skipReason":null},"line":55,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart"},"type":"testStart","time":5064}
+{"testID":233,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5071}
+{"test":{"id":234,"name":"TaskModel deserializes from JSON correctly","suiteID":174,"groupIDs":[229,230],"metadata":{"skip":false,"skipReason":null},"line":74,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart"},"type":"testStart","time":5071}
+{"testID":234,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5083}
+{"test":{"id":235,"name":"TaskModel copyWith works correctly","suiteID":174,"groupIDs":[229,230],"metadata":{"skip":false,"skipReason":null},"line":98,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart"},"type":"testStart","time":5083}
+{"testID":235,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5087}
+{"group":{"id":236,"suiteID":174,"parentID":229,"name":"TaskPriority","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":120,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart"},"type":"group","time":5088}
+{"test":{"id":237,"name":"TaskPriority has correct values","suiteID":174,"groupIDs":[229,236],"metadata":{"skip":false,"skipReason":null},"line":121,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart"},"type":"testStart","time":5088}
+{"testID":237,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5090}
+{"group":{"id":238,"suiteID":174,"parentID":229,"name":"TaskStatus","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":129,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart"},"type":"group","time":5091}
+{"test":{"id":239,"name":"TaskStatus has correct values","suiteID":174,"groupIDs":[229,238],"metadata":{"skip":false,"skipReason":null},"line":130,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart"},"type":"testStart","time":5091}
+{"testID":239,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5093}
+{"suite":{"id":240,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart"},"type":"suite","time":5119}
+{"test":{"id":241,"name":"loading C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart","suiteID":240,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":5119}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":196,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":5355}
+{"group":{"id":242,"suiteID":195,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":10,"line":null,"column":null,"url":null},"type":"group","time":5356}
+{"group":{"id":243,"suiteID":195,"parentID":242,"name":"UserModel","metadata":{"skip":false,"skipReason":null},"testCount":8,"line":5,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"group","time":5356}
+{"test":{"id":244,"name":"UserModel creates a normal user model","suiteID":195,"groupIDs":[242,243],"metadata":{"skip":false,"skipReason":null},"line":6,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"testStart","time":5356}
+{"testID":244,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5379}
+{"test":{"id":245,"name":"UserModel creates a scrum team user model","suiteID":195,"groupIDs":[242,243],"metadata":{"skip":false,"skipReason":null},"line":26,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"testStart","time":5379}
+{"testID":245,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5383}
+{"test":{"id":246,"name":"UserModel serializes to JSON correctly","suiteID":195,"groupIDs":[242,243],"metadata":{"skip":false,"skipReason":null},"line":43,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"testStart","time":5383}
+{"testID":246,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5388}
+{"test":{"id":247,"name":"UserModel deserializes from JSON correctly","suiteID":195,"groupIDs":[242,243],"metadata":{"skip":false,"skipReason":null},"line":61,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"testStart","time":5388}
+{"testID":247,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5402}
+{"test":{"id":248,"name":"UserModel scrum role serializes correctly","suiteID":195,"groupIDs":[242,243],"metadata":{"skip":false,"skipReason":null},"line":78,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"testStart","time":5403}
+{"testID":248,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5406}
+{"test":{"id":249,"name":"UserModel default projectIds is empty list","suiteID":195,"groupIDs":[242,243],"metadata":{"skip":false,"skipReason":null},"line":95,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"testStart","time":5407}
+{"testID":249,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5409}
+{"test":{"id":250,"name":"UserModel lastLoginAt is nullable","suiteID":195,"groupIDs":[242,243],"metadata":{"skip":false,"skipReason":null},"line":108,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"testStart","time":5410}
+{"testID":250,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5414}
+{"test":{"id":251,"name":"UserModel copyWith works correctly","suiteID":195,"groupIDs":[242,243],"metadata":{"skip":false,"skipReason":null},"line":121,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"testStart","time":5415}
+{"testID":251,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5421}
+{"group":{"id":252,"suiteID":195,"parentID":242,"name":"UserType","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":138,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"group","time":5421}
+{"test":{"id":253,"name":"UserType has correct values","suiteID":195,"groupIDs":[242,252],"metadata":{"skip":false,"skipReason":null},"line":139,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"testStart","time":5422}
+{"testID":253,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5426}
+{"group":{"id":254,"suiteID":195,"parentID":242,"name":"ScrumRole","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":146,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"group","time":5426}
+{"test":{"id":255,"name":"ScrumRole has correct values","suiteID":195,"groupIDs":[242,254],"metadata":{"skip":false,"skipReason":null},"line":147,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart"},"type":"testStart","time":5427}
+{"testID":255,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5431}
+{"suite":{"id":256,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart"},"type":"suite","time":5467}
+{"test":{"id":257,"name":"loading C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart","suiteID":256,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":5467}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":219,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":5693}
+{"group":{"id":258,"suiteID":218,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":27,"line":null,"column":null,"url":null},"type":"group","time":5694}
+{"group":{"id":259,"suiteID":218,"parentID":258,"name":"Validators","metadata":{"skip":false,"skipReason":null},"testCount":27,"line":5,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"group","time":5694}
+{"group":{"id":260,"suiteID":218,"parentID":259,"name":"Validators email","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":6,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"group","time":5694}
+{"test":{"id":261,"name":"Validators email returns error when email is null","suiteID":218,"groupIDs":[258,259,260],"metadata":{"skip":false,"skipReason":null},"line":7,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5694}
+{"testID":261,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5714}
+{"test":{"id":262,"name":"Validators email returns error when email is empty","suiteID":218,"groupIDs":[258,259,260],"metadata":{"skip":false,"skipReason":null},"line":11,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5715}
+{"testID":262,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5718}
+{"test":{"id":263,"name":"Validators email returns error when email is invalid","suiteID":218,"groupIDs":[258,259,260],"metadata":{"skip":false,"skipReason":null},"line":15,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5718}
+{"testID":263,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5721}
+{"test":{"id":264,"name":"Validators email returns null when email is valid","suiteID":218,"groupIDs":[258,259,260],"metadata":{"skip":false,"skipReason":null},"line":21,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5722}
+{"testID":264,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5724}
+{"group":{"id":265,"suiteID":218,"parentID":259,"name":"Validators password","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":27,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"group","time":5724}
+{"test":{"id":266,"name":"Validators password returns error when password is null","suiteID":218,"groupIDs":[258,259,265],"metadata":{"skip":false,"skipReason":null},"line":28,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5725}
+{"testID":266,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5727}
+{"test":{"id":267,"name":"Validators password returns error when password is empty","suiteID":218,"groupIDs":[258,259,265],"metadata":{"skip":false,"skipReason":null},"line":32,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5727}
+{"testID":267,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5730}
+{"test":{"id":268,"name":"Validators password returns error when password is too short","suiteID":218,"groupIDs":[258,259,265],"metadata":{"skip":false,"skipReason":null},"line":36,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5730}
+{"testID":268,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5734}
+{"test":{"id":269,"name":"Validators password returns null when password is valid","suiteID":218,"groupIDs":[258,259,265],"metadata":{"skip":false,"skipReason":null},"line":40,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5735}
+{"testID":269,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5738}
+{"group":{"id":270,"suiteID":218,"parentID":259,"name":"Validators confirmPassword","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":46,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"group","time":5738}
+{"test":{"id":271,"name":"Validators confirmPassword returns error when passwords do not match","suiteID":218,"groupIDs":[258,259,270],"metadata":{"skip":false,"skipReason":null},"line":47,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5738}
+{"testID":271,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5741}
+{"test":{"id":272,"name":"Validators confirmPassword returns error when confirm password is empty","suiteID":218,"groupIDs":[258,259,270],"metadata":{"skip":false,"skipReason":null},"line":52,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5742}
+{"testID":272,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5746}
+{"test":{"id":273,"name":"Validators confirmPassword returns null when passwords match","suiteID":218,"groupIDs":[258,259,270],"metadata":{"skip":false,"skipReason":null},"line":58,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5746}
+{"testID":273,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5750}
+{"group":{"id":274,"suiteID":218,"parentID":259,"name":"Validators name","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":64,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"group","time":5750}
+{"test":{"id":275,"name":"Validators name returns error when name is null","suiteID":218,"groupIDs":[258,259,274],"metadata":{"skip":false,"skipReason":null},"line":65,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5750}
+{"testID":275,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5754}
+{"test":{"id":276,"name":"Validators name returns error when name is empty","suiteID":218,"groupIDs":[258,259,274],"metadata":{"skip":false,"skipReason":null},"line":69,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5755}
+{"testID":276,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5759}
+{"test":{"id":277,"name":"Validators name returns error when name is too short","suiteID":218,"groupIDs":[258,259,274],"metadata":{"skip":false,"skipReason":null},"line":73,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5759}
+{"testID":277,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5763}
+{"test":{"id":278,"name":"Validators name returns null when name is valid","suiteID":218,"groupIDs":[258,259,274],"metadata":{"skip":false,"skipReason":null},"line":77,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5764}
+{"testID":278,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5769}
+{"group":{"id":279,"suiteID":218,"parentID":259,"name":"Validators surname","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":83,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"group","time":5770}
+{"test":{"id":280,"name":"Validators surname returns error when surname is null","suiteID":218,"groupIDs":[258,259,279],"metadata":{"skip":false,"skipReason":null},"line":84,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5770}
+{"testID":280,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5773}
+{"test":{"id":281,"name":"Validators surname returns error when surname is too short","suiteID":218,"groupIDs":[258,259,279],"metadata":{"skip":false,"skipReason":null},"line":88,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5774}
+{"testID":281,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5777}
+{"test":{"id":282,"name":"Validators surname returns null when surname is valid","suiteID":218,"groupIDs":[258,259,279],"metadata":{"skip":false,"skipReason":null},"line":92,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5777}
+{"testID":282,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5781}
+{"group":{"id":283,"suiteID":218,"parentID":259,"name":"Validators required","metadata":{"skip":false,"skipReason":null},"testCount":3,"line":97,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"group","time":5782}
+{"test":{"id":284,"name":"Validators required returns error when value is null","suiteID":218,"groupIDs":[258,259,283],"metadata":{"skip":false,"skipReason":null},"line":98,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5782}
+{"testID":284,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5786}
+{"test":{"id":285,"name":"Validators required returns error when value is empty","suiteID":218,"groupIDs":[258,259,283],"metadata":{"skip":false,"skipReason":null},"line":102,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5786}
+{"testID":285,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5789}
+{"test":{"id":286,"name":"Validators required returns null when value is provided","suiteID":218,"groupIDs":[258,259,283],"metadata":{"skip":false,"skipReason":null},"line":106,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5790}
+{"testID":286,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5792}
+{"group":{"id":287,"suiteID":218,"parentID":259,"name":"Validators projectTitle","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":111,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"group","time":5793}
+{"test":{"id":288,"name":"Validators projectTitle returns error when title is too short","suiteID":218,"groupIDs":[258,259,287],"metadata":{"skip":false,"skipReason":null},"line":112,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5793}
+{"testID":288,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5798}
+{"test":{"id":289,"name":"Validators projectTitle returns null when title is valid","suiteID":218,"groupIDs":[258,259,287],"metadata":{"skip":false,"skipReason":null},"line":116,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5799}
+{"testID":289,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5803}
+{"group":{"id":290,"suiteID":218,"parentID":259,"name":"Validators taskTitle","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":121,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"group","time":5804}
+{"test":{"id":291,"name":"Validators taskTitle returns error when title is empty","suiteID":218,"groupIDs":[258,259,290],"metadata":{"skip":false,"skipReason":null},"line":122,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5804}
+{"testID":291,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5807}
+{"test":{"id":292,"name":"Validators taskTitle returns null when title is valid","suiteID":218,"groupIDs":[258,259,290],"metadata":{"skip":false,"skipReason":null},"line":126,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5808}
+{"testID":292,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5811}
+{"group":{"id":293,"suiteID":218,"parentID":259,"name":"Validators sprintTitle","metadata":{"skip":false,"skipReason":null},"testCount":2,"line":131,"column":5,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"group","time":5812}
+{"test":{"id":294,"name":"Validators sprintTitle returns error when title is empty","suiteID":218,"groupIDs":[258,259,293],"metadata":{"skip":false,"skipReason":null},"line":132,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5812}
+{"testID":294,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5814}
+{"test":{"id":295,"name":"Validators sprintTitle returns null when title is valid","suiteID":218,"groupIDs":[258,259,293],"metadata":{"skip":false,"skipReason":null},"line":136,"column":7,"url":"file:///C:/projects/termpaper/Kaizen/test/unit/validators_test.dart"},"type":"testStart","time":5814}
+{"testID":295,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":5817}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"suite":{"id":296,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart"},"type":"suite","time":5844}
+{"test":{"id":297,"name":"loading C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart","suiteID":296,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":5844}
+{"testID":228,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":6026}
+{"group":{"id":298,"suiteID":227,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":6,"line":null,"column":null,"url":null},"type":"group","time":6026}
+{"group":{"id":299,"suiteID":227,"parentID":298,"name":"ChooseRegistrationScreen","metadata":{"skip":false,"skipReason":null},"testCount":6,"line":13,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/choose_registration_screen_test.dart"},"type":"group","time":6026}
+{"test":{"id":300,"name":"ChooseRegistrationScreen renders title and subtitle","suiteID":227,"groupIDs":[298,299],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":14,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/choose_registration_screen_test.dart"},"type":"testStart","time":6026}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":241,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":6446}
+{"group":{"id":301,"suiteID":240,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":9,"line":null,"column":null,"url":null},"type":"group","time":6447}
+{"group":{"id":302,"suiteID":240,"parentID":301,"name":"LoginScreen","metadata":{"skip":false,"skipReason":null},"testCount":9,"line":22,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart"},"type":"group","time":6447}
+{"test":{"id":303,"name":"LoginScreen renders login form elements","suiteID":240,"groupIDs":[301,302],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":23,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart"},"type":"testStart","time":6447}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":257,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":6718}
+{"group":{"id":304,"suiteID":256,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":null,"column":null,"url":null},"type":"group","time":6718}
+{"group":{"id":305,"suiteID":256,"parentID":304,"name":"RegisterNormalScreen","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":21,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart"},"type":"group","time":6718}
+{"test":{"id":306,"name":"RegisterNormalScreen renders all form fields","suiteID":256,"groupIDs":[304,305],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":22,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart"},"type":"testStart","time":6718}
+{"testID":300,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6922}
+{"test":{"id":307,"name":"ChooseRegistrationScreen shows Normal User card","suiteID":227,"groupIDs":[298,299],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":24,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/choose_registration_screen_test.dart"},"type":"testStart","time":6923}
+{"testID":307,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":6992}
+{"test":{"id":308,"name":"ChooseRegistrationScreen shows Scrum Team User card","suiteID":227,"groupIDs":[298,299],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":32,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/choose_registration_screen_test.dart"},"type":"testStart","time":6992}
+{"testID":297,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":7008}
+{"group":{"id":309,"suiteID":296,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":null,"column":null,"url":null},"type":"group","time":7009}
+{"group":{"id":310,"suiteID":296,"parentID":309,"name":"RegisterScrumScreen","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":20,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart"},"type":"group","time":7009}
+{"test":{"id":311,"name":"RegisterScrumScreen renders all form fields","suiteID":296,"groupIDs":[309,310],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":21,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart"},"type":"testStart","time":7009}
+{"testID":308,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7059}
+{"test":{"id":312,"name":"ChooseRegistrationScreen shows \"Already have an account?\" link","suiteID":227,"groupIDs":[298,299],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":40,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/choose_registration_screen_test.dart"},"type":"testStart","time":7059}
+{"testID":312,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7111}
+{"test":{"id":313,"name":"ChooseRegistrationScreen has Register in app bar","suiteID":227,"groupIDs":[298,299],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":47,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/choose_registration_screen_test.dart"},"type":"testStart","time":7111}
+{"testID":313,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7153}
+{"test":{"id":314,"name":"ChooseRegistrationScreen has forward arrow icons on cards","suiteID":227,"groupIDs":[298,299],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":53,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/choose_registration_screen_test.dart"},"type":"testStart","time":7153}
+{"testID":314,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7203}
+{"suite":{"id":315,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart"},"type":"suite","time":7242}
+{"test":{"id":316,"name":"loading C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart","suiteID":315,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":7242}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":303,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":7850}
+{"test":{"id":317,"name":"LoginScreen shows Google sign-in button","suiteID":240,"groupIDs":[301,302],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":41,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart"},"type":"testStart","time":7850}
+{"testID":317,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8053}
+{"test":{"id":318,"name":"LoginScreen shows OR divider","suiteID":240,"groupIDs":[301,302],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":48,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart"},"type":"testStart","time":8053}
+{"testID":306,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8245}
+{"test":{"id":319,"name":"RegisterNormalScreen shows Register button","suiteID":256,"groupIDs":[304,305],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":33,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart"},"type":"testStart","time":8246}
+{"testID":318,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8252}
+{"test":{"id":320,"name":"LoginScreen shows \"Don't have an account?\" text","suiteID":240,"groupIDs":[301,302],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":55,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart"},"type":"testStart","time":8253}
+{"testID":316,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":8268}
+{"group":{"id":321,"suiteID":315,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":6,"line":null,"column":null,"url":null},"type":"group","time":8268}
+{"group":{"id":322,"suiteID":315,"parentID":321,"name":"ResetPasswordScreen","metadata":{"skip":false,"skipReason":null},"testCount":6,"line":20,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart"},"type":"group","time":8268}
+{"test":{"id":323,"name":"ResetPasswordScreen renders title and description","suiteID":315,"groupIDs":[321,322],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":21,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart"},"type":"testStart","time":8268}
+{"testID":320,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8458}
+{"test":{"id":324,"name":"LoginScreen validates empty email","suiteID":240,"groupIDs":[301,302],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":62,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart"},"type":"testStart","time":8459}
+{"testID":319,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8502}
+{"test":{"id":325,"name":"RegisterNormalScreen has Normal User in app bar","suiteID":256,"groupIDs":[304,305],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":40,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart"},"type":"testStart","time":8502}
+{"testID":311,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8625}
+{"test":{"id":326,"name":"RegisterScrumScreen shows Scrum Team User in app bar","suiteID":296,"groupIDs":[309,310],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":32,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart"},"type":"testStart","time":8625}
+{"testID":325,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8713}
+{"test":{"id":327,"name":"RegisterNormalScreen validates empty fields on submit","suiteID":256,"groupIDs":[304,305],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":47,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart"},"type":"testStart","time":8713}
+{"testID":324,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8763}
+{"test":{"id":328,"name":"LoginScreen validates empty password","suiteID":240,"groupIDs":[301,302],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":74,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart"},"type":"testStart","time":8764}
+{"testID":326,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":8908}
+{"test":{"id":329,"name":"RegisterScrumScreen shows role selector","suiteID":296,"groupIDs":[309,310],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":39,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart"},"type":"testStart","time":8909}
+{"testID":328,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9071}
+{"test":{"id":330,"name":"LoginScreen validates invalid email format","suiteID":240,"groupIDs":[301,302],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":90,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart"},"type":"testStart","time":9072}
+{"testID":327,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9133}
+{"test":{"id":331,"name":"RegisterNormalScreen validates password mismatch","suiteID":256,"groupIDs":[304,305],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":62,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart"},"type":"testStart","time":9133}
+{"testID":329,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9165}
+{"test":{"id":332,"name":"RegisterScrumScreen shows Register button","suiteID":296,"groupIDs":[309,310],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":49,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart"},"type":"testStart","time":9165}
+{"testID":330,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9408}
+{"test":{"id":333,"name":"LoginScreen toggles password visibility","suiteID":240,"groupIDs":[301,302],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":109,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart"},"type":"testStart","time":9409}
+{"testID":332,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9436}
+{"test":{"id":334,"name":"RegisterScrumScreen validates empty fields on submit","suiteID":296,"groupIDs":[309,310],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":56,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart"},"type":"testStart","time":9437}
+{"testID":323,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9674}
+{"test":{"id":335,"name":"ResetPasswordScreen shows email field","suiteID":315,"groupIDs":[321,322],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":29,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart"},"type":"testStart","time":9674}
+{"testID":333,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9711}
+{"test":{"id":336,"name":"LoginScreen has email and lock icons","suiteID":240,"groupIDs":[301,302],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":124,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart"},"type":"testStart","time":9711}
+{"testID":335,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9792}
+{"test":{"id":337,"name":"ResetPasswordScreen shows send reset email button","suiteID":315,"groupIDs":[321,322],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":37,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart"},"type":"testStart","time":9792}
+{"testID":331,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9886}
+{"test":{"id":338,"name":"RegisterNormalScreen has person and lock icons","suiteID":256,"groupIDs":[304,305],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":88,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart"},"type":"testStart","time":9887}
+{"testID":336,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9890}
+{"testID":337,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9912}
+{"test":{"id":339,"name":"ResetPasswordScreen validates empty email","suiteID":315,"groupIDs":[321,322],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":44,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart"},"type":"testStart","time":9912}
+{"suite":{"id":340,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/widget/core/custom_button_test.dart"},"type":"suite","time":9941}
+{"test":{"id":341,"name":"loading C:/projects/termpaper/Kaizen/test/widget/core/custom_button_test.dart","suiteID":340,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":9941}
+{"testID":334,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":9950}
+{"test":{"id":342,"name":"RegisterScrumScreen has groups icon in header","suiteID":296,"groupIDs":[309,310],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":71,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart"},"type":"testStart","time":9950}
+{"testID":338,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":10112}
+{"test":{"id":343,"name":"RegisterNormalScreen toggles password visibility","suiteID":256,"groupIDs":[304,305],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":97,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart"},"type":"testStart","time":10113}
+{"testID":339,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":10154}
+{"test":{"id":344,"name":"ResetPasswordScreen validates invalid email format","suiteID":315,"groupIDs":[321,322],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":56,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart"},"type":"testStart","time":10154}
+{"testID":342,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":10220}
+{"test":{"id":345,"name":"RegisterScrumScreen shows subtitle text","suiteID":296,"groupIDs":[309,310],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":78,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart"},"type":"testStart","time":10221}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":344,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":10416}
+{"test":{"id":346,"name":"ResetPasswordScreen has lock reset icon","suiteID":315,"groupIDs":[321,322],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":69,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart"},"type":"testStart","time":10417}
+{"testID":343,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":10425}
+{"suite":{"id":347,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart"},"type":"suite","time":10471}
+{"test":{"id":348,"name":"loading C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart","suiteID":347,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":10471}
+{"testID":345,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":10494}
+{"testID":346,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":10522}
+{"suite":{"id":349,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart"},"type":"suite","time":10537}
+{"test":{"id":350,"name":"loading C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart","suiteID":349,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":10538}
+{"suite":{"id":351,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart"},"type":"suite","time":10554}
+{"test":{"id":352,"name":"loading C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart","suiteID":351,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":10554}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":341,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":10823}
+{"group":{"id":353,"suiteID":340,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":null,"column":null,"url":null},"type":"group","time":10823}
+{"group":{"id":354,"suiteID":340,"parentID":353,"name":"CustomButton","metadata":{"skip":false,"skipReason":null},"testCount":7,"line":6,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_button_test.dart"},"type":"group","time":10824}
+{"test":{"id":355,"name":"CustomButton displays text","suiteID":340,"groupIDs":[353,354],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":7,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_button_test.dart"},"type":"testStart","time":10824}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":348,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":11328}
+{"group":{"id":356,"suiteID":347,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":8,"line":null,"column":null,"url":null},"type":"group","time":11328}
+{"group":{"id":357,"suiteID":347,"parentID":356,"name":"CustomTextField","metadata":{"skip":false,"skipReason":null},"testCount":8,"line":6,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart"},"type":"group","time":11329}
+{"test":{"id":358,"name":"CustomTextField displays label and hint","suiteID":347,"groupIDs":[356,357],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":7,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart"},"type":"testStart","time":11329}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":355,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11517}
+{"test":{"id":359,"name":"CustomButton calls onPressed when tapped","suiteID":340,"groupIDs":[353,354],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":22,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_button_test.dart"},"type":"testStart","time":11517}
+{"testID":359,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11621}
+{"test":{"id":360,"name":"CustomButton does not call onPressed when loading","suiteID":340,"groupIDs":[353,354],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":39,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_button_test.dart"},"type":"testStart","time":11622}
+{"testID":360,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11668}
+{"test":{"id":361,"name":"CustomButton shows CircularProgressIndicator when loading","suiteID":340,"groupIDs":[353,354],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":57,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_button_test.dart"},"type":"testStart","time":11669}
+{"testID":350,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":11675}
+{"group":{"id":362,"suiteID":349,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":9,"line":null,"column":null,"url":null},"type":"group","time":11675}
+{"group":{"id":363,"suiteID":349,"parentID":362,"name":"CreateProjectScreen","metadata":{"skip":false,"skipReason":null},"testCount":9,"line":21,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart"},"type":"group","time":11676}
+{"test":{"id":364,"name":"CreateProjectScreen renders title and description fields","suiteID":349,"groupIDs":[362,363],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":22,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart"},"type":"testStart","time":11676}
+{"testID":361,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11710}
+{"test":{"id":365,"name":"CustomButton does not call onPressed when onPressed is null","suiteID":340,"groupIDs":[353,354],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":73,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_button_test.dart"},"type":"testStart","time":11710}
+{"testID":365,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11741}
+{"test":{"id":366,"name":"CustomButton renders outlined variant","suiteID":340,"groupIDs":[353,354],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":90,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_button_test.dart"},"type":"testStart","time":11742}
+{"testID":366,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11776}
+{"test":{"id":367,"name":"CustomButton renders icon when provided","suiteID":340,"groupIDs":[353,354],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":106,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_button_test.dart"},"type":"testStart","time":11777}
+{"testID":367,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":11836}
+{"suite":{"id":368,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart"},"type":"suite","time":11874}
+{"test":{"id":369,"name":"loading C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart","suiteID":368,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":11874}
+{"testID":352,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":12041}
+{"group":{"id":370,"suiteID":351,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":null,"column":null,"url":null},"type":"group","time":12041}
+{"group":{"id":371,"suiteID":351,"parentID":370,"name":"ProjectsScreen","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":65,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart"},"type":"group","time":12041}
+{"test":{"id":372,"name":"ProjectsScreen shows empty state when no projects","suiteID":351,"groupIDs":[370,371],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":66,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart"},"type":"testStart","time":12042}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":358,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12227}
+{"test":{"id":373,"name":"CustomTextField shows prefix icon","suiteID":347,"groupIDs":[356,357],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":22,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart"},"type":"testStart","time":12227}
+{"testID":373,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12289}
+{"test":{"id":374,"name":"CustomTextField calls validator on form submit","suiteID":347,"groupIDs":[356,357],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":37,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart"},"type":"testStart","time":12290}
+{"testID":374,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12348}
+{"test":{"id":375,"name":"CustomTextField shows validation error","suiteID":347,"groupIDs":[356,357],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":63,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart"},"type":"testStart","time":12348}
+{"testID":375,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12446}
+{"test":{"id":376,"name":"CustomTextField accepts text input","suiteID":347,"groupIDs":[356,357],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":89,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart"},"type":"testStart","time":12446}
+{"testID":376,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12604}
+{"test":{"id":377,"name":"CustomTextField obscures text when obscureText is true","suiteID":347,"groupIDs":[356,357],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":107,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart"},"type":"testStart","time":12604}
+{"testID":377,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12645}
+{"test":{"id":378,"name":"CustomTextField disables input when enabled is false","suiteID":347,"groupIDs":[356,357],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":126,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart"},"type":"testStart","time":12646}
+{"testID":378,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12692}
+{"test":{"id":379,"name":"CustomTextField calls onChanged callback","suiteID":347,"groupIDs":[356,357],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":142,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart"},"type":"testStart","time":12692}
+{"testID":369,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":12749}
+{"group":{"id":380,"suiteID":368,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":null,"column":null,"url":null},"type":"group","time":12750}
+{"group":{"id":381,"suiteID":368,"parentID":380,"name":"CreateTaskDialog","metadata":{"skip":false,"skipReason":null},"testCount":4,"line":38,"column":3,"url":"file:///C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart"},"type":"group","time":12750}
+{"test":{"id":382,"name":"CreateTaskDialog renders dialog with all fields","suiteID":368,"groupIDs":[380,381],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":39,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart"},"type":"testStart","time":12750}
+{"testID":379,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12753}
+{"suite":{"id":383,"platform":"vm","path":"C:/projects/termpaper/Kaizen/test/widget_test.dart"},"type":"suite","time":12797}
+{"test":{"id":384,"name":"loading C:/projects/termpaper/Kaizen/test/widget_test.dart","suiteID":383,"groupIDs":[],"metadata":{"skip":false,"skipReason":null},"line":null,"column":null,"url":null},"type":"testStart","time":12797}
+{"testID":364,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":12946}
+{"test":{"id":385,"name":"CreateProjectScreen has Create Project in app bar","suiteID":349,"groupIDs":[362,363],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":30,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart"},"type":"testStart","time":12947}
+
+[{"event":"test.startedProcess","params":{"vmServiceUri":null}}]
+{"testID":385,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":13083}
+{"test":{"id":386,"name":"CreateProjectScreen shows team member invitation section","suiteID":349,"groupIDs":[362,363],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":37,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart"},"type":"testStart","time":13084}
+{"testID":372,"messageType":"print","message":"[ProjectsScreen] User loaded: uid=test-uid, userType=normal, scrumRole=null, email=test@example.com","type":"print","time":13119}
+{"testID":372,"messageType":"print","message":"[PermissionHelper] canCreateProject: userType=normal, scrumRole=null ΓåÆ true","type":"print","time":13127}
+{"testID":372,"messageType":"print","message":"[ProjectsScreen] canCreateProject=true","type":"print","time":13127}
+{"testID":372,"messageType":"print","message":"[PermissionHelper] canCreateProject: userType=normal, scrumRole=null ΓåÆ true","type":"print","time":13131}
+{"testID":372,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":13131}
+{"test":{"id":387,"name":"ProjectsScreen shows My Projects title","suiteID":351,"groupIDs":[370,371],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":74,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart"},"type":"testStart","time":13131}
+{"testID":386,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":13205}
+{"test":{"id":388,"name":"CreateProjectScreen validates empty title on submit","suiteID":349,"groupIDs":[362,363],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":45,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart"},"type":"testStart","time":13205}
+{"testID":387,"messageType":"print","message":"[ProjectsScreen] User loaded: uid=test-uid, userType=normal, scrumRole=null, email=test@example.com","type":"print","time":13429}
+{"testID":387,"messageType":"print","message":"[PermissionHelper] canCreateProject: userType=normal, scrumRole=null ΓåÆ true","type":"print","time":13429}
+{"testID":387,"messageType":"print","message":"[ProjectsScreen] canCreateProject=true","type":"print","time":13430}
+{"testID":387,"messageType":"print","message":"[PermissionHelper] canCreateProject: userType=normal, scrumRole=null ΓåÆ true","type":"print","time":13430}
+{"testID":387,"messageType":"print","message":"ΓòÉΓòÉΓòí EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK Γò₧ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ\nThe following TestFailure was thrown running a test:\nExpected: exactly one matching candidate\n  Actual: _TextWidgetFinder:<Found 0 widgets with text \"My Projects\": []>\n   Which: means none were found but one was expected\n\nWhen the exception was thrown, this was the stack:\n#4      main.<anonymous closure>.<anonymous closure> (file:///C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart:78:7)\n<asynchronous suspension>\n#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)\n<asynchronous suspension>\n#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)\n<asynchronous suspension>\n<asynchronous suspension>\n(elided one frame from package:stack_trace)\n\nThis was caught by the test expectation on the following line:\n  file:///C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart line 78\nThe test description was:\n  shows My Projects title\nΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ","type":"print","time":13431}
+{"testID":387,"error":"Test failed. See exception logs above.\nThe test description was: shows My Projects title","stackTrace":"","isFailure":false,"type":"error","time":13431}
+{"testID":387,"result":"error","skipped":false,"hidden":false,"type":"testDone","time":13432}
+{"test":{"id":389,"name":"ProjectsScreen shows project in list","suiteID":351,"groupIDs":[370,371],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":81,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart"},"type":"testStart","time":13433}
+{"testID":388,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":13459}
+{"test":{"id":390,"name":"CreateProjectScreen validates short title","suiteID":349,"groupIDs":[362,363],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":57,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart"},"type":"testStart","time":13460}
+{"testID":384,"result":"success","skipped":false,"hidden":true,"type":"testDone","time":13579}
+{"group":{"id":391,"suiteID":383,"parentID":null,"name":"","metadata":{"skip":false,"skipReason":null},"testCount":1,"line":null,"column":null,"url":null},"type":"group","time":13579}
+{"test":{"id":392,"name":"Placeholder test","suiteID":383,"groupIDs":[391],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":4,"root_column":3,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget_test.dart"},"type":"testStart","time":13579}
+{"testID":389,"messageType":"print","message":"[ProjectsScreen] User loaded: uid=test-uid, userType=normal, scrumRole=null, email=test@example.com","type":"print","time":13660}
+{"testID":389,"messageType":"print","message":"[PermissionHelper] canCreateProject: userType=normal, scrumRole=null ΓåÆ true","type":"print","time":13661}
+{"testID":389,"messageType":"print","message":"[ProjectsScreen] canCreateProject=true","type":"print","time":13661}
+{"testID":389,"messageType":"print","message":"[PermissionHelper] canCreateProject: userType=normal, scrumRole=null ΓåÆ true","type":"print","time":13661}
+{"testID":389,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":13662}
+{"test":{"id":393,"name":"ProjectsScreen shows multiple projects","suiteID":351,"groupIDs":[370,371],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":88,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart"},"type":"testStart","time":13662}
+{"testID":390,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":13704}
+{"test":{"id":394,"name":"CreateProjectScreen adds invite email as chip","suiteID":349,"groupIDs":[362,363],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":72,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart"},"type":"testStart","time":13704}
+{"testID":393,"messageType":"print","message":"[ProjectsScreen] User loaded: uid=test-uid, userType=normal, scrumRole=null, email=test@example.com","type":"print","time":13763}
+{"testID":393,"messageType":"print","message":"[PermissionHelper] canCreateProject: userType=normal, scrumRole=null ΓåÆ true","type":"print","time":13763}
+{"testID":393,"messageType":"print","message":"[ProjectsScreen] canCreateProject=true","type":"print","time":13763}
+{"testID":393,"messageType":"print","message":"[PermissionHelper] canCreateProject: userType=normal, scrumRole=null ΓåÆ true","type":"print","time":13763}
+{"testID":393,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":13764}
+{"testID":392,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":13841}
+{"testID":394,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":13931}
+{"test":{"id":395,"name":"CreateProjectScreen rejects invalid invite email","suiteID":349,"groupIDs":[362,363],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":91,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart"},"type":"testStart","time":13931}
+{"testID":382,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":14044}
+{"test":{"id":396,"name":"CreateTaskDialog shows AI auto-estimate button","suiteID":368,"groupIDs":[380,381],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":51,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart"},"type":"testStart","time":14044}
+{"testID":395,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":14076}
+{"test":{"id":397,"name":"CreateProjectScreen removes invite email chip","suiteID":349,"groupIDs":[362,363],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":108,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart"},"type":"testStart","time":14076}
+{"testID":396,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":14167}
+{"test":{"id":398,"name":"CreateTaskDialog has cancel and create buttons","suiteID":368,"groupIDs":[380,381],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":60,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart"},"type":"testStart","time":14167}
+{"testID":398,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":14281}
+{"test":{"id":399,"name":"CreateTaskDialog priority dropdown has all options","suiteID":368,"groupIDs":[380,381],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":69,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart"},"type":"testStart","time":14281}
+{"testID":397,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":14293}
+{"test":{"id":400,"name":"CreateProjectScreen has title and description icons","suiteID":349,"groupIDs":[362,363],"metadata":{"skip":false,"skipReason":null},"line":174,"column":5,"url":"package:flutter_test/src/widget_tester.dart","root_line":130,"root_column":5,"root_url":"file:///C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart"},"type":"testStart","time":14294}
+{"testID":400,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":14374}
+{"testID":399,"result":"success","skipped":false,"hidden":false,"type":"testDone","time":14522}
+{"success":false,"type":"done","time":14555}

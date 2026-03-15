@@ -5,7 +5,6 @@ import '../../../../core/constants/app_strings.dart';
 import '../../../../core/widgets/loading_indicator.dart';
 import '../../../auth/presentation/providers/permission_provider.dart';
 import '../../../projects/presentation/providers/project_list_provider.dart';
-import '../../../sprints/data/datasources/firebase_sprint_datasource.dart';
 import '../../../sprints/presentation/providers/sprint_controller.dart';
 import '../../data/models/task_model.dart';
 import '../providers/task_controller.dart';
@@ -14,6 +13,7 @@ import '../widgets/comment_section.dart';
 import '../widgets/priority_indicator.dart';
 import '../widgets/edit_task_dialog.dart';
 import '../../../../core/services/smart_intelligence_service.dart';
+import '../../../ai/presentation/widgets/ai_suggestion_card.dart';
 
 /// Task details screen + comments (FR25)
 class TaskDetailsScreen extends ConsumerWidget {
@@ -165,12 +165,25 @@ class TaskDetailsScreen extends ConsumerWidget {
                                     task.title,
                                     task.description,
                                   );
-                                  ref.read(taskControllerProvider.notifier).updateTask(
-                                    taskId: task.id,
-                                    storyPoints: points,
-                                  );
-                                  ScaffoldMessenger.of(context).showSnackBar(
-                                    SnackBar(content: Text('Estimated $points points')),
+                                  showModalBottomSheet(
+                                    context: context,
+                                    builder: (_) => Padding(
+                                      padding: const EdgeInsets.all(16),
+                                      child: AiSuggestionCard(
+                                        title: 'Story Point Estimate',
+                                        content: 'Suggested complexity: $points story points\nBased on task title and description keywords.',
+                                        acceptLabel: 'Apply',
+                                        dismissLabel: 'Cancel',
+                                        onAccept: () {
+                                          ref.read(taskControllerProvider.notifier).updateTask(
+                                            taskId: task.id,
+                                            storyPoints: points,
+                                          );
+                                          Navigator.pop(context);
+                                        },
+                                        onDismiss: () => Navigator.pop(context),
+                                      ),
+                                    ),
                                   );
                                 },
                               ),
@@ -197,26 +210,48 @@ class TaskDetailsScreen extends ConsumerWidget {
                           ] else if (canManageTask)
                             Builder(
                               builder: (context) {
-                                final projectAsync = ref.watch(projectByIdProvider(projectId));
-                                final members = projectAsync.value?.members ?? [];
+                                // ref.watch keeps the widget reactive so the
+                                // assignee row below updates when the project loads.
+                                ref.watch(projectByIdProvider(projectId));
                                 return Padding(
                                   padding: const EdgeInsets.symmetric(vertical: 4),
                                   child: ActionChip(
                                     avatar: const Icon(Icons.person_add_outlined, size: 16, color: AppColors.accentGreen),
                                     label: const Text('Smart Assign'),
-                                    onPressed: () {
+                                    onPressed: () async {
+                                      // Read the future directly so members are
+                                      // always fully resolved at tap-time, not captured
+                                      // as a stale null during the initial loading state.
+                                      final project = await ref.read(
+                                        projectByIdProvider(projectId).future,
+                                      );
+                                      final resolvedMembers = project?.members ?? [];
                                       final bestMember = SmartIntelligenceService.suggestAssignee(
                                         taskToAssign: task,
                                         allProjectTasks: tasks,
-                                        projectMembers: members,
+                                        projectMembers: resolvedMembers,
                                       );
+                                      if (!context.mounted) return;
                                       if (bestMember != null) {
-                                        ref.read(taskControllerProvider.notifier).updateTask(
-                                          taskId: task.id,
-                                          assignedToUserId: bestMember.userId,
-                                        );
-                                        ScaffoldMessenger.of(context).showSnackBar(
-                                          SnackBar(content: Text('Smart assigned to ${bestMember.name} ${bestMember.surname}')),
+                                        showModalBottomSheet(
+                                          context: context,
+                                          builder: (_) => Padding(
+                                            padding: const EdgeInsets.all(16),
+                                            child: AiSuggestionCard(
+                                              title: 'Smart Assign Suggestion',
+                                              content: 'Suggested assignee: ${bestMember.name} ${bestMember.surname}\nReason: Least active tasks + role match',
+                                              acceptLabel: 'Assign',
+                                              dismissLabel: 'Cancel',
+                                              onAccept: () {
+                                                ref.read(taskControllerProvider.notifier).updateTask(
+                                                  taskId: task.id,
+                                                  assignedToUserId: bestMember.userId,
+                                                );
+                                                Navigator.pop(context);
+                                              },
+                                              onDismiss: () => Navigator.pop(context),
+                                            ),
+                                          ),
                                         );
                                       } else {
                                         ScaffoldMessenger.of(context).showSnackBar(
@@ -339,13 +374,13 @@ class TaskDetailsScreen extends ConsumerWidget {
 
   Future<void> _addToSprint(
       BuildContext context, WidgetRef ref, TaskModel task) async {
-    // Look up the project to find its active or planning sprint
+    // Look up the active sprint via provider (Clean Architecture: no direct datasource)
     final projectAsync = await ref.read(projectByIdProvider(projectId).future);
     String? sprintId = projectAsync?.currentSprintId;
 
-    // If no currentSprintId, find a planning or active sprint
+    // If no currentSprintId on the project, query through the provider
     if (sprintId == null) {
-      final sprint = await FirebaseSprintDatasource().getActiveSprint(projectId);
+      final sprint = await ref.read(activeSprintProvider(projectId).future);
       sprintId = sprint?.id;
     }
 

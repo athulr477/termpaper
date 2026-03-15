@@ -23,6 +23,24 @@ import '../../features/profile/presentation/screens/profile_screen.dart';
 import '../../features/profile/presentation/screens/edit_profile_screen.dart';
 import 'route_constants.dart';
 
+/// Shared fade transition builder used by every route
+CustomTransitionPage<void> _fadePage({
+  required LocalKey key,
+  required Widget child,
+}) {
+  return CustomTransitionPage<void>(
+    key: key,
+    child: child,
+    transitionDuration: const Duration(milliseconds: 250),
+    transitionsBuilder: (context, animation, secondaryAnimation, child) {
+      return FadeTransition(
+        opacity: CurveTween(curve: Curves.easeInOut).animate(animation),
+        child: child,
+      );
+    },
+  );
+}
+
 /// GoRouter configuration with auth guard + user document verification
 final routerProvider = Provider<GoRouter>((ref) {
   final authState = ref.watch(authStateProvider);
@@ -98,89 +116,128 @@ final routerProvider = Provider<GoRouter>((ref) {
       // Splash
       GoRoute(
         path: RouteConstants.splash,
-        builder: (context, state) => const SplashScreen(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const SplashScreen(),
+        ),
       ),
 
       // Login
       GoRoute(
         path: RouteConstants.login,
-        builder: (context, state) => const LoginScreen(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const LoginScreen(),
+        ),
       ),
 
       // Registration type chooser
       GoRoute(
         path: RouteConstants.register,
-        builder: (context, state) => const ChooseRegistrationScreen(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const ChooseRegistrationScreen(),
+        ),
       ),
 
       // Normal user registration
       GoRoute(
         path: RouteConstants.registerNormal,
-        builder: (context, state) => const RegisterNormalScreen(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const RegisterNormalScreen(),
+        ),
       ),
 
       // Scrum user registration
       GoRoute(
         path: RouteConstants.registerScrum,
-        builder: (context, state) => const RegisterScrumScreen(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const RegisterScrumScreen(),
+        ),
       ),
 
       // Password reset
       GoRoute(
         path: RouteConstants.resetPassword,
-        builder: (context, state) => const ResetPasswordScreen(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const ResetPasswordScreen(),
+        ),
       ),
 
       // Google user type selection
       GoRoute(
         path: RouteConstants.googleUserType,
-        builder: (context, state) => const GoogleUserTypeScreen(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const GoogleUserTypeScreen(),
+        ),
       ),
 
       // Home = Projects list
       GoRoute(
         path: RouteConstants.home,
-        builder: (context, state) => const ProjectsScreen(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const ProjectsScreen(),
+        ),
       ),
 
       // Projects
       GoRoute(
         path: RouteConstants.projects,
-        builder: (context, state) => const ProjectsScreen(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const ProjectsScreen(),
+        ),
       ),
 
       // Create project
       GoRoute(
         path: RouteConstants.createProject,
-        builder: (context, state) => const CreateProjectScreen(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const CreateProjectScreen(),
+        ),
       ),
 
       // Project details
       GoRoute(
         path: '/projects/:projectId',
-        builder: (context, state) {
+        pageBuilder: (context, state) {
           final projectId = state.pathParameters['projectId']!;
-          return ProjectDetailsScreen(projectId: projectId);
+          return _fadePage(
+            key: state.pageKey,
+            child: ProjectDetailsScreen(projectId: projectId),
+          );
         },
         routes: [
           // Product backlog
           GoRoute(
             path: 'backlog',
-            builder: (context, state) {
+            pageBuilder: (context, state) {
               final projectId = state.pathParameters['projectId']!;
-              return ProductBacklogScreen(projectId: projectId);
+              return _fadePage(
+                key: state.pageKey,
+                child: ProductBacklogScreen(projectId: projectId),
+              );
             },
           ),
 
           // Task details
           GoRoute(
             path: 'tasks/:taskId',
-            builder: (context, state) {
+            pageBuilder: (context, state) {
               final projectId = state.pathParameters['projectId']!;
               final taskId = state.pathParameters['taskId']!;
-              return TaskDetailsScreen(
-                projectId: projectId,
-                taskId: taskId,
+              return _fadePage(
+                key: state.pageKey,
+                child: TaskDetailsScreen(
+                  projectId: projectId,
+                  taskId: taskId,
+                ),
               );
             },
           ),
@@ -188,18 +245,24 @@ final routerProvider = Provider<GoRouter>((ref) {
           // Sprint
           GoRoute(
             path: 'sprint',
-            builder: (context, state) {
+            pageBuilder: (context, state) {
               final projectId = state.pathParameters['projectId']!;
-              return SprintScreen(projectId: projectId);
+              return _fadePage(
+                key: state.pageKey,
+                child: SprintScreen(projectId: projectId),
+              );
             },
           ),
 
           // Sprint report
           GoRoute(
             path: 'sprint/report',
-            builder: (context, state) {
+            pageBuilder: (context, state) {
               final projectId = state.pathParameters['projectId']!;
-              return SprintReportScreen(projectId: projectId);
+              return _fadePage(
+                key: state.pageKey,
+                child: SprintReportScreen(projectId: projectId),
+              );
             },
           ),
         ],
@@ -208,10 +271,11 @@ final routerProvider = Provider<GoRouter>((ref) {
       // QR code display for project
       GoRoute(
         path: '/projects/qr/:projectId',
-        builder: (context, state) {
+        pageBuilder: (context, state) {
           final projectId = state.pathParameters['projectId']!;
-          return ProjectQrDialog(
-            projectId: projectId,
+          return _fadePage(
+            key: state.pageKey,
+            child: ProjectQrDialog(projectId: projectId),
           );
         },
       ),
@@ -219,19 +283,28 @@ final routerProvider = Provider<GoRouter>((ref) {
       // QR scanner
       GoRoute(
         path: RouteConstants.qrScanner,
-        builder: (context, state) => const QrScannerWidget(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const QrScannerWidget(),
+        ),
       ),
 
       // Profile
       GoRoute(
         path: RouteConstants.profile,
-        builder: (context, state) => const ProfileScreen(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const ProfileScreen(),
+        ),
       ),
 
       // Edit profile
       GoRoute(
         path: RouteConstants.editProfile,
-        builder: (context, state) => const EditProfileScreen(),
+        pageBuilder: (context, state) => _fadePage(
+          key: state.pageKey,
+          child: const EditProfileScreen(),
+        ),
       ),
     ],
     errorBuilder: (context, state) => Scaffold(

@@ -268,12 +268,12 @@ void main() {
           PermissionHelper.canChangeTaskStatus(project, 'user-1'), isTrue);
     });
 
-    test('scrum master cannot change task status in work project', () {
+    test('scrum master can change task status in work project', () {
       final project = makeProject(
         members: [makeMember('user-1', role: 'scrumMaster')],
       );
       expect(
-          PermissionHelper.canChangeTaskStatus(project, 'user-1'), isFalse);
+          PermissionHelper.canChangeTaskStatus(project, 'user-1'), isTrue);
     });
   });
 
@@ -298,11 +298,11 @@ void main() {
       expect(PermissionHelper.canComment(project, 'user-1'), isTrue);
     });
 
-    test('scrum master cannot comment in work project', () {
+    test('scrum master can comment in work project', () {
       final project = makeProject(
         members: [makeMember('user-1', role: 'scrumMaster')],
       );
-      expect(PermissionHelper.canComment(project, 'user-1'), isFalse);
+      expect(PermissionHelper.canComment(project, 'user-1'), isTrue);
     });
   });
 }

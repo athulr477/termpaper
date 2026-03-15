@@ -6,6 +6,7 @@ import '../../data/models/sprint_model.dart';
 import '../../../tasks/presentation/providers/task_list_provider.dart';
 import '../providers/sprint_controller.dart';
 import '../widgets/sprint_progress_card.dart';
+import '../widgets/burndown_chart.dart';
 
 /// Sprint report / history screen (FR20)
 class SprintReportScreen extends ConsumerWidget {
@@ -87,7 +88,13 @@ class _SprintReportCard extends ConsumerWidget {
                 ),
                 const SizedBox(height: 12),
                 tasksAsync.when(
-                  data: (tasks) => SprintProgressCard(tasks: tasks),
+                  data: (tasks) => Column(
+                    children: [
+                      SprintProgressCard(tasks: tasks),
+                      const SizedBox(height: 12),
+                      BurndownChart(sprint: sprint, tasks: tasks),
+                    ],
+                  ),
                   loading: () => const LoadingIndicator(),
                   error: (e, _) => Text(e.toString()),
                 ),

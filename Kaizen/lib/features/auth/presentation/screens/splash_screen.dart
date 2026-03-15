@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -18,22 +20,33 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
     with SingleTickerProviderStateMixin {
   late AnimationController _animationController;
   late Animation<double> _fadeAnimation;
+  Timer? _timeoutTimer;
 
   @override
   void initState() {
     super.initState();
     _animationController = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 1500),
+      duration: const Duration(milliseconds: 600),
     );
     _fadeAnimation = Tween<double>(begin: 0.0, end: 1.0).animate(
       CurvedAnimation(parent: _animationController, curve: Curves.easeIn),
     );
     _animationController.forward();
+
+    // Bug fix: if the user is authenticated but has no Firestore doc,
+    // the GoRouter redirect never fires and the splash screen gets stuck.
+    // After 5 seconds, force a redirect to /login as a safety net.
+    _timeoutTimer = Timer(const Duration(seconds: 5), () {
+      if (mounted) {
+        context.go('/login');
+      }
+    });
   }
 
   @override
   void dispose() {
+    _timeoutTimer?.cancel();
     _animationController.dispose();
     super.dispose();
   }
@@ -54,7 +67,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
     });
 
     return Scaffold(
-      backgroundColor: AppColors.primaryBlue,
+      backgroundColor: AppColors.backgroundLight,
       body: Center(
         child: FadeTransition(
           opacity: _fadeAnimation,
@@ -88,7 +101,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
                 style: TextStyle(
                   fontSize: 36,
                   fontWeight: FontWeight.bold,
-                  color: Colors.white,
+                  color: AppColors.textPrimary,
                   letterSpacing: 2,
                 ),
               ),
@@ -97,7 +110,9 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
                 AppStrings.appTagline,
                 style: TextStyle(
                   fontSize: 16,
-                  color: Colors.white.withValues(alpha: 0.8),
+                  color: AppColors.textPrimary,
+                ).copyWith(
+                  color: AppColors.textSecondary.withValues(alpha: 0.6),
                 ),
               ),
               const SizedBox(height: 48),
@@ -105,7 +120,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
                 width: 32,
                 height: 32,
                 child: CircularProgressIndicator(
-                  color: Colors.white,
+                  color: AppColors.primaryBlue,
                   strokeWidth: 3,
                 ),
               ),

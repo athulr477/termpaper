@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_strings.dart';
 import '../../../../core/widgets/empty_state_widget.dart';
 import '../../../../core/widgets/loading_indicator.dart';
+import '../../../../core/widgets/shimmer_loading.dart';
 import '../../../../core/widgets/error_widget.dart';
 import '../../../auth/presentation/providers/permission_provider.dart';
 import '../../data/models/sprint_model.dart';
@@ -14,9 +16,11 @@ import '../../../tasks/presentation/providers/task_controller.dart';
 import '../providers/sprint_controller.dart';
 import '../widgets/sprint_timer_widget.dart';
 import '../widgets/sprint_progress_card.dart';
+import '../widgets/burndown_chart.dart';
 import '../widgets/create_sprint_dialog.dart';
 import '../widgets/edit_sprint_dialog.dart';
 import '../../../../core/services/smart_intelligence_service.dart';
+import '../../../../core/services/notification_service.dart';
 
 /// Sprint management screen (FR18-FR21)
 class SprintScreen extends ConsumerWidget {
@@ -80,6 +84,34 @@ class SprintScreen extends ConsumerWidget {
                       icon: const Icon(Icons.add),
                       label: const Text(AppStrings.createSprint),
                     ),
+                  ] else ...[
+                    const SizedBox(height: 16),
+                    Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 32),
+                      child: Card(
+                        color: AppColors.primaryBlue.withValues(alpha: 0.07),
+                        child: Padding(
+                          padding: const EdgeInsets.all(16),
+                          child: Row(
+                            children: [
+                              Icon(Icons.info_outline,
+                                  color: AppColors.primaryBlue, size: 20),
+                              const SizedBox(width: 12),
+                              Expanded(
+                                child: Text(
+                                  'Sprints are created by the Scrum Master or Product Owner. '
+                                  'Check back once a sprint has been started.',
+                                  style: TextStyle(
+                                    fontSize: 13,
+                                    color: AppColors.primaryBlue,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
                   ],
                 ],
               ),
@@ -91,7 +123,7 @@ class SprintScreen extends ConsumerWidget {
             projectId: projectId,
           );
         },
-        loading: () => const LoadingIndicator(),
+        loading: () => const ShimmerCardList(),
         error: (e, _) => AppErrorWidget(
           message: e.toString(),
           onRetry: () => ref.invalidate(projectSprintsProvider(projectId)),
@@ -146,6 +178,19 @@ class _ActiveSprintView extends ConsumerWidget {
         return true;
       },
     );
+
+    // Show notification if sprint ends in 1 or 2 days
+    final daysLeft = sprint.endDate.difference(DateTime.now()).inDays;
+    if (daysLeft <= 2 &&
+        daysLeft >= 0 &&
+        sprint.status == SprintStatus.active) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        NotificationService.showSprintDeadlineNotification(
+          sprintTitle: sprint.title,
+          daysLeft: daysLeft,
+        );
+      });
+    }
 
     return SingleChildScrollView(
       padding: const EdgeInsets.all(16),
@@ -238,6 +283,15 @@ class _ActiveSprintView extends ConsumerWidget {
 
           const SizedBox(height: 16),
 
+          // Burndown chart
+          sprintTasksAsync.when(
+            data: (tasks) => BurndownChart(sprint: sprint, tasks: tasks),
+            loading: () => const SizedBox.shrink(),
+            error: (_, __) => const SizedBox.shrink(),
+          ),
+
+          const SizedBox(height: 16),
+
           // Sprint tasks - Kanban board (swim-lane view)
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -246,8 +300,8 @@ class _ActiveSprintView extends ConsumerWidget {
                   style: Theme.of(context).textTheme.titleMedium),
               if (canManageTask)
                 TextButton.icon(
-                  onPressed: () => _showAddTasksDialog(
-                      context, ref, sprint, projectId),
+                  onPressed: () =>
+                      _showAddTasksDialog(context, ref, sprint, projectId),
                   icon: const Icon(Icons.add, size: 18),
                   label: const Text('Add Tasks'),
                 ),
@@ -264,15 +318,13 @@ class _ActiveSprintView extends ConsumerWidget {
                 );
               }
 
-              final todoTasks = tasks
-                  .where((t) => t.status == TaskStatus.toDo)
-                  .toList();
+              final todoTasks =
+                  tasks.where((t) => t.status == TaskStatus.toDo).toList();
               final inProgressTasks = tasks
                   .where((t) => t.status == TaskStatus.inProgress)
                   .toList();
-              final doneTasks = tasks
-                  .where((t) => t.status == TaskStatus.done)
-                  .toList();
+              final doneTasks =
+                  tasks.where((t) => t.status == TaskStatus.done).toList();
 
               return SizedBox(
                 height: 400,
@@ -363,8 +415,7 @@ class _KanbanColumn extends ConsumerWidget {
         },
         onAcceptWithDetails: (details) async {
           final task = details.data;
-          // Optimistic UI update could be added here, but Riverpod stream
-          // usually updates fast enough locally.
+          HapticFeedback.lightImpact();
           await ref.read(taskControllerProvider.notifier).updateTask(
                 taskId: task.id,
                 status: status,
@@ -374,7 +425,9 @@ class _KanbanColumn extends ConsumerWidget {
           final isHovering = candidateData.isNotEmpty;
           return Container(
             decoration: BoxDecoration(
-              color: isHovering ? color.withValues(alpha: 0.15) : color.withValues(alpha: 0.05),
+              color: isHovering
+                  ? color.withValues(alpha: 0.15)
+                  : color.withValues(alpha: 0.05),
               borderRadius: BorderRadius.circular(8),
               border: Border.all(
                 color: isHovering ? color : color.withValues(alpha: 0.2),
@@ -386,11 +439,12 @@ class _KanbanColumn extends ConsumerWidget {
                 // Column header
                 Container(
                   width: double.infinity,
-                  padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 8),
+                  padding:
+                      const EdgeInsets.symmetric(vertical: 8, horizontal: 8),
                   decoration: BoxDecoration(
                     color: color.withValues(alpha: 0.15),
-                    borderRadius: const BorderRadius.vertical(
-                        top: Radius.circular(8)),
+                    borderRadius:
+                        const BorderRadius.vertical(top: Radius.circular(8)),
                   ),
                   child: Row(
                     children: [
@@ -406,9 +460,10 @@ class _KanbanColumn extends ConsumerWidget {
                       Expanded(
                         child: Text(
                           title,
-                          style: Theme.of(context).textTheme.labelMedium?.copyWith(
-                                fontWeight: FontWeight.bold,
-                              ),
+                          style:
+                              Theme.of(context).textTheme.labelMedium?.copyWith(
+                                    fontWeight: FontWeight.bold,
+                                  ),
                           overflow: TextOverflow.ellipsis,
                         ),
                       ),
@@ -436,7 +491,10 @@ class _KanbanColumn extends ConsumerWidget {
                             padding: const EdgeInsets.all(8),
                             child: Text(
                               'Drop tasks here',
-                              style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .bodySmall
+                                  ?.copyWith(
                                     color: AppColors.textSecondary,
                                   ),
                             ),
@@ -608,21 +666,24 @@ class _AddBacklogTasksSheet extends ConsumerWidget {
                       style: Theme.of(context).textTheme.titleMedium),
                   Row(
                     children: [
-                      if (backlogAsync.hasValue && backlogAsync.value!.isNotEmpty)
+                      if (backlogAsync.hasValue &&
+                          backlogAsync.value!.isNotEmpty)
                         FilledButton.tonalIcon(
                           icon: const Icon(Icons.auto_awesome, size: 16),
                           label: Text('Smart Plan ($velocity SP)'),
                           style: FilledButton.styleFrom(
-                            backgroundColor: AppColors.accentGreen.withValues(alpha: 0.2),
+                            backgroundColor:
+                                AppColors.accentGreen.withValues(alpha: 0.2),
                             foregroundColor: AppColors.accentGreen,
                           ),
                           onPressed: () async {
-                            final suggested = SmartIntelligenceService.suggestSprintBacklog(
+                            final suggested =
+                                SmartIntelligenceService.suggestSprintBacklog(
                               productBacklog: backlogAsync.value!,
                               teamVelocity: velocity,
                             );
                             if (suggested.isEmpty) return;
-                            
+
                             int count = 0;
                             for (final t in suggested) {
                               final success = await ref
@@ -633,7 +694,9 @@ class _AddBacklogTasksSheet extends ConsumerWidget {
                             if (context.mounted) {
                               Navigator.pop(context);
                               ScaffoldMessenger.of(context).showSnackBar(
-                                SnackBar(content: Text('Smart planned $count tasks for this sprint!')),
+                                SnackBar(
+                                    content: Text(
+                                        'Smart planned $count tasks for this sprint!')),
                               );
                               ref.invalidate(backlogTasksProvider(projectId));
                               ref.invalidate(sprintTasksProvider(
