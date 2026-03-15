@@ -265,6 +265,21 @@ class ProjectDetailsScreen extends ConsumerWidget {
                 ),
                 const SizedBox(height: 8),
 
+                // Sprint History Link
+                Card(
+                  child: ListTile(
+                    leading: const CircleAvatar(
+                      backgroundColor: Color(0xFFF3E5F5),
+                      child: Icon(Icons.history, color: Colors.deepPurple),
+                    ),
+                    title: const Text('Sprint History'),
+                    subtitle: const Text('View past sprint reports'),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => context.push('/projects/${project.id}/sprint/report'),
+                  ),
+                ),
+                const SizedBox(height: 8),
+
                 // Share QR Code
                 Card(
                   child: ListTile(
@@ -294,24 +309,6 @@ class ProjectDetailsScreen extends ConsumerWidget {
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () {
                       context.push(RouteConstants.qrScanner);
-                    },
-                  ),
-                ),
-
-                const SizedBox(height: 8),
-
-                // Sprint History
-                Card(
-                  child: ListTile(
-                    leading: const CircleAvatar(
-                      backgroundColor: Color(0xFFF3E5F5),
-                      child: Icon(Icons.history, color: Colors.deepPurple),
-                    ),
-                    title: const Text('Sprint History'),
-                    subtitle: const Text('View past sprint reports'),
-                    trailing: const Icon(Icons.chevron_right),
-                    onTap: () {
-                      context.push('/projects/${project.id}/sprint/report');
                     },
                   ),
                 ),

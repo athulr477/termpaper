@@ -207,11 +207,11 @@ void main() {
       expect(PermissionHelper.canManageSprint(project, 'user-1'), isFalse);
     });
 
-    test('product owner can manage sprint in work project', () {
+    test('product owner cannot manage sprint in work project', () {
       final project = makeProject(
         members: [makeMember('user-1', role: 'productOwner')],
       );
-      expect(PermissionHelper.canManageSprint(project, 'user-1'), isTrue);
+      expect(PermissionHelper.canManageSprint(project, 'user-1'), isFalse);
     });
   });
 
@@ -229,11 +229,11 @@ void main() {
       expect(PermissionHelper.canManageTask(project, 'user-1'), isTrue);
     });
 
-    test('scrum master can manage task in work project', () {
+    test('scrum master cannot manage task in work project', () {
       final project = makeProject(
         members: [makeMember('user-1', role: 'scrumMaster')],
       );
-      expect(PermissionHelper.canManageTask(project, 'user-1'), isTrue);
+      expect(PermissionHelper.canManageTask(project, 'user-1'), isFalse);
     });
 
     test('developer cannot manage task in work project', () {
@@ -268,12 +268,12 @@ void main() {
           PermissionHelper.canChangeTaskStatus(project, 'user-1'), isTrue);
     });
 
-    test('scrum master can change task status in work project', () {
+    test('scrum master cannot change task status in work project', () {
       final project = makeProject(
         members: [makeMember('user-1', role: 'scrumMaster')],
       );
       expect(
-          PermissionHelper.canChangeTaskStatus(project, 'user-1'), isTrue);
+          PermissionHelper.canChangeTaskStatus(project, 'user-1'), isFalse);
     });
   });
 

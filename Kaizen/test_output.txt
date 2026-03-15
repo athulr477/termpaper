@@ -1,0 +1,62 @@
+00:00 +0: loading C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart
+00:00 +0: getUserRole returns role when user is a member
+00:00 +1: getUserRole returns null when user is not a member
+00:00 +2: isPersonalProject returns true for personal mode
+00:00 +3: isPersonalProject returns false for work mode
+00:00 +4: canCreateProject normal user can create project
+[PermissionHelper] canCreateProject: userType=normal, scrumRole=null → true
+00:00 +5: canCreateProject scrum master can create project
+[PermissionHelper] canCreateProject: userType=scrumTeam, scrumRole=scrumMaster → true
+00:00 +6: canCreateProject product owner cannot create project
+[PermissionHelper] canCreateProject: userType=scrumTeam, scrumRole=productOwner → false
+00:00 +7: canCreateProject developer cannot create project
+[PermissionHelper] canCreateProject: userType=scrumTeam, scrumRole=developer → false
+00:00 +8: canDeleteProject creator can delete personal project
+00:00 +9: canDeleteProject sole member can delete personal project
+00:00 +10: canDeleteProject scrum master can delete work project
+00:00 +11: canDeleteProject developer cannot delete work project
+00:00 +12: canDeleteProject creator can delete work project
+00:00 +13: canEditProject any member can edit personal project
+00:00 +14: canEditProject scrum master can edit work project
+[PermissionHelper] canEditProject: mode=work, role=scrumMaster → true
+00:00 +15: canEditProject developer cannot edit work project
+[PermissionHelper] canEditProject: mode=work, role=developer → false
+00:00 +16: canEditProject product owner cannot edit work project
+[PermissionHelper] canEditProject: mode=work, role=productOwner → false
+00:00 +17: canManageSprint any member can manage sprint in personal project
+00:00 +18: canManageSprint scrum master can manage sprint in work project
+[PermissionHelper] canManageSprint: mode=work, role=scrumMaster → true
+00:00 +19: canManageSprint developer cannot manage sprint in work project
+[PermissionHelper] canManageSprint: mode=work, role=developer → false
+00:00 +20: canManageSprint product owner can manage sprint in work project
+[PermissionHelper] canManageSprint: mode=work, role=productOwner → false
+00:00 +20 -1: canManageSprint product owner can manage sprint in work project [E]
+  Expected: true
+    Actual: <false>
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test\unit\permission_helper_test.dart 214:7         main.<fn>.<fn>
+  
+00:00 +20 -1: canManageTask any member can manage task in personal project
+00:00 +21 -1: canManageTask product owner can manage task in work project
+[PermissionHelper] canManageTask: mode=work, role=productOwner → true
+00:00 +22 -1: canManageTask scrum master cannot manage task in work project
+[PermissionHelper] canManageTask: mode=work, role=scrumMaster → false
+00:00 +23 -1: canManageTask developer cannot manage task in work project
+[PermissionHelper] canManageTask: mode=work, role=developer → false
+00:00 +24 -1: canChangeTaskStatus any member can change status in personal project
+00:00 +25 -1: canChangeTaskStatus product owner can change status in work project
+[PermissionHelper] canChangeTaskStatus: mode=work, role=productOwner → true
+00:00 +26 -1: canChangeTaskStatus developer can change status in work project
+[PermissionHelper] canChangeTaskStatus: mode=work, role=developer → true
+00:00 +27 -1: canChangeTaskStatus scrum master cannot change task status in work project
+[PermissionHelper] canChangeTaskStatus: mode=work, role=scrumMaster → false
+00:00 +28 -1: canComment any member can comment in personal project
+00:00 +29 -1: canComment product owner can comment in work project
+[PermissionHelper] canComment: mode=work, role=productOwner → true
+00:00 +30 -1: canComment developer can comment in work project
+[PermissionHelper] canComment: mode=work, role=developer → true
+00:00 +31 -1: canComment scrum master can comment in work project
+[PermissionHelper] canComment: mode=work, role=scrumMaster → true
+00:00 +32 -1: Some tests failed.

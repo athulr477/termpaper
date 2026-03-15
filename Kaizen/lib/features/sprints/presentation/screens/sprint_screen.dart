@@ -84,27 +84,21 @@ class SprintScreen extends ConsumerWidget {
                       icon: const Icon(Icons.add),
                       label: const Text(AppStrings.createSprint),
                     ),
-                  ] else ...[
-                    const SizedBox(height: 16),
+                  ],
+                  if (!canManageSprint)
                     Padding(
-                      padding: const EdgeInsets.symmetric(horizontal: 32),
+                      padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
                       child: Card(
-                        color: AppColors.primaryBlue.withValues(alpha: 0.07),
                         child: Padding(
                           padding: const EdgeInsets.all(16),
                           child: Row(
                             children: [
-                              Icon(Icons.info_outline,
-                                  color: AppColors.primaryBlue, size: 20),
+                              const Icon(Icons.info_outline, size: 20),
                               const SizedBox(width: 12),
-                              Expanded(
+                              const Expanded(
                                 child: Text(
-                                  'Sprints are created by the Scrum Master or Product Owner. '
-                                  'Check back once a sprint has been started.',
-                                  style: TextStyle(
-                                    fontSize: 13,
-                                    color: AppColors.primaryBlue,
-                                  ),
+                                  'Sprints are created by the Scrum Master.\nCheck back once a sprint has been created.',
+                                  style: TextStyle(fontSize: 13),
                                 ),
                               ),
                             ],
@@ -112,7 +106,6 @@ class SprintScreen extends ConsumerWidget {
                         ),
                       ),
                     ),
-                  ],
                 ],
               ),
             );

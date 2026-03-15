@@ -72,13 +72,12 @@ class PermissionHelper {
   // ─── Sprint permissions ──────────────────────────────────────
 
   /// Can the user create / start / complete / edit a sprint?
-  /// - Work mode: Scrum Master or Product Owner
+  /// - Work mode: Scrum Master
   /// - Personal mode: any member
   static bool canManageSprint(ProjectModel project, String userId) {
     if (project.mode == ProjectMode.personal) return true;
     final role = getUserRole(project, userId);
-    final result = role == ScrumRole.scrumMaster.name ||
-        role == ScrumRole.productOwner.name;
+    final result = role == ScrumRole.scrumMaster.name;
     debugPrint('[PermissionHelper] canManageSprint: '
         'mode=${project.mode.name}, role=$role → $result');
     return result;
@@ -87,26 +86,24 @@ class PermissionHelper {
   // ─── Task permissions ────────────────────────────────────────
 
   /// Can the user create / edit / delete tasks and manage sprint backlog?
-  /// - Work mode: Product Owner or Scrum Master
+  /// - Work mode: Product Owner
   /// - Personal mode: any member
   static bool canManageTask(ProjectModel project, String userId) {
     if (project.mode == ProjectMode.personal) return true;
     final role = getUserRole(project, userId);
-    final result = role == ScrumRole.productOwner.name ||
-        role == ScrumRole.scrumMaster.name;
+    final result = role == ScrumRole.productOwner.name;
     debugPrint('[PermissionHelper] canManageTask: '
         'mode=${project.mode.name}, role=$role → $result');
     return result;
   }
 
   /// Can the user change a task's status?
-  /// - Work mode: Scrum Master, Product Owner or Developer (all roles can move tasks)
+  /// - Work mode: Product Owner or Developer
   /// - Personal mode: any member
   static bool canChangeTaskStatus(ProjectModel project, String userId) {
     if (project.mode == ProjectMode.personal) return true;
     final role = getUserRole(project, userId);
-    final result = role == ScrumRole.scrumMaster.name ||
-        role == ScrumRole.productOwner.name ||
+    final result = role == ScrumRole.productOwner.name ||
         role == ScrumRole.developer.name;
     debugPrint('[PermissionHelper] canChangeTaskStatus: '
         'mode=${project.mode.name}, role=$role → $result');
