@@ -426,10 +426,13 @@ class ProjectDetailsScreen extends ConsumerWidget {
   }
 
   static IconData _getRoleIcon(String? role) {
-    switch (role) {
-      case 'scrumMaster':
+    if (role == null) return Icons.person_outline;
+    final normalized = role.toLowerCase().replaceAll(' ', '').replaceAll('_', '');
+    
+    switch (normalized) {
+      case 'scrummaster':
         return Icons.shield_outlined;
-      case 'productOwner':
+      case 'productowner':
         return Icons.inventory_outlined;
       case 'developer':
         return Icons.code;
@@ -439,10 +442,13 @@ class ProjectDetailsScreen extends ConsumerWidget {
   }
 
   static String _getRoleDisplayName(String? role) {
-    switch (role) {
-      case 'scrumMaster':
+    if (role == null) return 'Member';
+    final normalized = role.toLowerCase().replaceAll(' ', '').replaceAll('_', '');
+
+    switch (normalized) {
+      case 'scrummaster':
         return 'Scrum Master';
-      case 'productOwner':
+      case 'productowner':
         return 'Product Owner';
       case 'developer':
         return 'Developer';

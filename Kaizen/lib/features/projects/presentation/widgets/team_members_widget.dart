@@ -41,10 +41,13 @@ class _MemberTile extends StatelessWidget {
   const _MemberTile({required this.member});
 
   Color _getRoleColor(String? role) {
-    switch (role) {
-      case 'scrumMaster':
+    if (role == null) return AppColors.textSecondary;
+    final normalized = role.toLowerCase().replaceAll(' ', '').replaceAll('_', '');
+
+    switch (normalized) {
+      case 'scrummaster':
         return AppColors.roleScrumMaster;
-      case 'productOwner':
+      case 'productowner':
         return AppColors.roleProductOwner;
       case 'developer':
         return AppColors.roleDeveloper;
@@ -54,10 +57,13 @@ class _MemberTile extends StatelessWidget {
   }
 
   String _getRoleLabel(String? role) {
-    switch (role) {
-      case 'scrumMaster':
+    if (role == null) return 'Member';
+    final normalized = role.toLowerCase().replaceAll(' ', '').replaceAll('_', '');
+
+    switch (normalized) {
+      case 'scrummaster':
         return 'Scrum Master';
-      case 'productOwner':
+      case 'productowner':
         return 'Product Owner';
       case 'developer':
         return 'Developer';

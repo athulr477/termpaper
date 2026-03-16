@@ -28,7 +28,25 @@ class PermissionHelper {
     return project.mode == ProjectMode.personal;
   }
 
-  // ─── Project permissions ─────────────────────────────────────
+  // ── Helper for role checking ─────────────────────────────────
+  static bool _hasRole(String? role, ScrumRole targetRole) {
+    if (role == null) return false;
+    
+    // Normalize string: lower case, remove spaces and underscores to handle variations 
+    // such as "Product Owner", "product_owner", "productOwner".
+    final normalized = role.toLowerCase().replaceAll(' ', '').replaceAll('_', '');
+    
+    switch (targetRole) {
+      case ScrumRole.scrumMaster:
+        return normalized == 'scrummaster';
+      case ScrumRole.productOwner:
+        return normalized == 'productowner';
+      case ScrumRole.developer:
+        return normalized == 'developer';
+    }
+  }
+
+  // ── Project permissions ─────────────────────────────────────
 
   /// Can the user create a project?
   /// - Scrum Master → creates work-mode projects ✓
@@ -54,7 +72,7 @@ class PermissionHelper {
       return project.creatorId == userId || project.members.length <= 1;
     }
     final role = getUserRole(project, userId);
-    return role == ScrumRole.scrumMaster.name || project.creatorId == userId;
+    return _hasRole(role, ScrumRole.scrumMaster) || project.creatorId == userId;
   }
 
   /// Can the user edit project details (title, description, photo)?
@@ -63,13 +81,13 @@ class PermissionHelper {
   static bool canEditProject(ProjectModel project, String userId) {
     if (project.mode == ProjectMode.personal) return true;
     final role = getUserRole(project, userId);
-    final result = role == ScrumRole.scrumMaster.name;
+    final result = _hasRole(role, ScrumRole.scrumMaster);
     debugPrint('[PermissionHelper] canEditProject: '
         'mode=${project.mode.name}, role=$role → $result');
     return result;
   }
 
-  // ─── Sprint permissions ──────────────────────────────────────
+  // ── Sprint permissions ──────────────────────────────────────
 
   /// Can the user create / start / complete / edit a sprint?
   /// - Work mode: Scrum Master
@@ -77,13 +95,13 @@ class PermissionHelper {
   static bool canManageSprint(ProjectModel project, String userId) {
     if (project.mode == ProjectMode.personal) return true;
     final role = getUserRole(project, userId);
-    final result = role == ScrumRole.scrumMaster.name;
+    final result = _hasRole(role, ScrumRole.scrumMaster);
     debugPrint('[PermissionHelper] canManageSprint: '
         'mode=${project.mode.name}, role=$role → $result');
     return result;
   }
 
-  // ─── Task permissions ────────────────────────────────────────
+  // ── Task permissions ────────────────────────────────────────
 
   /// Can the user create / edit / delete tasks and manage sprint backlog?
   /// - Work mode: Product Owner
@@ -91,7 +109,7 @@ class PermissionHelper {
   static bool canManageTask(ProjectModel project, String userId) {
     if (project.mode == ProjectMode.personal) return true;
     final role = getUserRole(project, userId);
-    final result = role == ScrumRole.productOwner.name;
+    final result = _hasRole(role, ScrumRole.productOwner);
     debugPrint('[PermissionHelper] canManageTask: '
         'mode=${project.mode.name}, role=$role → $result');
     return result;
@@ -103,8 +121,8 @@ class PermissionHelper {
   static bool canChangeTaskStatus(ProjectModel project, String userId) {
     if (project.mode == ProjectMode.personal) return true;
     final role = getUserRole(project, userId);
-    final result = role == ScrumRole.productOwner.name ||
-        role == ScrumRole.developer.name;
+    final result = _hasRole(role, ScrumRole.productOwner) ||
+        _hasRole(role, ScrumRole.developer);
     debugPrint('[PermissionHelper] canChangeTaskStatus: '
         'mode=${project.mode.name}, role=$role → $result');
     return result;
@@ -116,9 +134,9 @@ class PermissionHelper {
   static bool canComment(ProjectModel project, String userId) {
     if (project.mode == ProjectMode.personal) return true;
     final role = getUserRole(project, userId);
-    final result = role == ScrumRole.scrumMaster.name ||
-        role == ScrumRole.productOwner.name ||
-        role == ScrumRole.developer.name;
+    final result = _hasRole(role, ScrumRole.scrumMaster) ||
+        _hasRole(role, ScrumRole.productOwner) ||
+        _hasRole(role, ScrumRole.developer);
     debugPrint('[PermissionHelper] canComment: '
         'mode=${project.mode.name}, role=$role → $result');
     return result;

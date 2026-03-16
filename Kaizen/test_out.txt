@@ -1,0 +1,324 @@
+00:00 +0: loading C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart
+00:00 +0: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension formatted formats date correctly
+00:00 +1: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension formattedWithTime formats date and time correctly
+00:00 +2: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension shortFormatted formats short date correctly
+00:00 +3: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension isToday returns true for today
+00:00 +4: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension isToday returns false for yesterday
+00:00 +5: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension isToday returns false for tomorrow
+00:00 +6: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension isPast returns true for past date
+00:00 +7: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension isPast returns false for future date
+00:00 +8: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension isFuture returns true for future date
+00:00 +9: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension isFuture returns false for past date
+00:00 +10: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension startOfDay returns midnight of the day
+00:00 +11: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension endOfDay returns end of the day
+00:00 +12: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension daysFromNow returns positive for future date
+00:00 +13: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension daysFromNow returns negative for past date
+00:00 +14: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension relativeTime returns Just now for recent time
+00:00 +15: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension relativeTime returns minutes ago
+00:00 +16: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension relativeTime returns hours ago
+00:00 +17: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension relativeTime returns days ago
+00:00 +18: C:/projects/termpaper/Kaizen/test/unit/datetime_extension_test.dart: DateTimeExtension relativeTime returns formatted date for old dates
+00:00 +19: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatDate formats date correctly
+00:00 +20: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatDate formats different month
+00:00 +21: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatDateTime formats date and time correctly
+00:00 +22: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatDateTime formats midnight correctly
+00:00 +23: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatShortDate formats short date correctly
+00:00 +24: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatTime formats time correctly
+00:00 +25: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatTime formats midnight correctly
+00:00 +26: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatRemainingTime returns Expired for negative duration
+00:00 +27: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatRemainingTime formats days and hours
+00:00 +28: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatRemainingTime formats single day
+00:00 +29: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatRemainingTime formats hours and minutes when less than a day
+00:00 +30: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatRemainingTime formats single hour
+00:00 +31: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatRemainingTime formats minutes only
+00:00 +32: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter formatRemainingTime formats zero duration
+00:00 +33: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter daysBetween returns correct number of days
+00:00 +34: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter daysBetween returns 0 for same day
+00:00 +35: C:/projects/termpaper/Kaizen/test/unit/date_formatter_test.dart: DateFormatter daysBetween returns negative for reversed dates
+00:00 +36: C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart: ErrorHandler returns user-friendly message for wrong-password
+00:00 +37: C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart: ErrorHandler returns user-friendly message for user-not-found
+00:00 +38: C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart: ErrorHandler returns user-friendly message for email-already-in-use
+00:00 +39: C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart: ErrorHandler returns generic message for unknown error
+00:00 +40: C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart: ErrorHandler returns generic message for non-Exception error
+00:00 +41: C:/projects/termpaper/Kaizen/test/unit/error_handler_test.dart: ErrorHandler handles SocketException message
+00:00 +42: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: getUserRole returns role when user is a member
+00:00 +43: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: getUserRole returns null when user is not a member
+00:00 +44: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: isPersonalProject returns true for personal mode
+00:00 +45: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: isPersonalProject returns false for work mode
+00:00 +46: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canCreateProject normal user can create project
+[PermissionHelper] canCreateProject: userType=normal, scrumRole=null → true
+00:00 +47: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canCreateProject scrum master can create project
+[PermissionHelper] canCreateProject: userType=scrumTeam, scrumRole=scrumMaster → true
+00:00 +48: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canCreateProject product owner cannot create project
+[PermissionHelper] canCreateProject: userType=scrumTeam, scrumRole=productOwner → false
+00:00 +49: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canCreateProject developer cannot create project
+[PermissionHelper] canCreateProject: userType=scrumTeam, scrumRole=developer → false
+00:00 +50: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canDeleteProject creator can delete personal project
+00:00 +51: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canDeleteProject sole member can delete personal project
+00:00 +52: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canDeleteProject scrum master can delete work project
+00:00 +53: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canDeleteProject developer cannot delete work project
+00:00 +54: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canDeleteProject creator can delete work project
+00:00 +55: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canEditProject any member can edit personal project
+00:00 +56: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canEditProject scrum master can edit work project
+[PermissionHelper] canEditProject: mode=work, role=scrumMaster → true
+00:00 +57: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canEditProject developer cannot edit work project
+[PermissionHelper] canEditProject: mode=work, role=developer → false
+00:00 +58: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canEditProject product owner cannot edit work project
+[PermissionHelper] canEditProject: mode=work, role=productOwner → false
+00:00 +59: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canManageSprint any member can manage sprint in personal project
+00:00 +60: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canManageSprint scrum master can manage sprint in work project
+[PermissionHelper] canManageSprint: mode=work, role=scrumMaster → true
+00:00 +61: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canManageSprint developer cannot manage sprint in work project
+[PermissionHelper] canManageSprint: mode=work, role=developer → false
+00:00 +62: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canManageSprint product owner cannot manage sprint in work project
+[PermissionHelper] canManageSprint: mode=work, role=productOwner → false
+00:00 +63: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canManageTask any member can manage task in personal project
+00:00 +64: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canManageTask product owner can manage task in work project
+[PermissionHelper] canManageTask: mode=work, role=productOwner → true
+00:00 +65: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canManageTask scrum master cannot manage task in work project
+[PermissionHelper] canManageTask: mode=work, role=scrumMaster → false
+00:00 +66: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canManageTask developer cannot manage task in work project
+[PermissionHelper] canManageTask: mode=work, role=developer → false
+00:00 +67: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canChangeTaskStatus any member can change status in personal project
+00:00 +68: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canChangeTaskStatus product owner can change status in work project
+[PermissionHelper] canChangeTaskStatus: mode=work, role=productOwner → true
+00:00 +69: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canChangeTaskStatus developer can change status in work project
+[PermissionHelper] canChangeTaskStatus: mode=work, role=developer → true
+00:00 +70: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canChangeTaskStatus scrum master cannot change task status in work project
+[PermissionHelper] canChangeTaskStatus: mode=work, role=scrumMaster → false
+00:00 +71: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canComment any member can comment in personal project
+00:00 +72: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canComment product owner can comment in work project
+[PermissionHelper] canComment: mode=work, role=productOwner → true
+00:00 +73: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canComment developer can comment in work project
+[PermissionHelper] canComment: mode=work, role=developer → true
+00:00 +74: C:/projects/termpaper/Kaizen/test/unit/permission_helper_test.dart: canComment scrum master can comment in work project
+[PermissionHelper] canComment: mode=work, role=scrumMaster → true
+00:01 +75: C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart: ProjectMemberModel creates with required fields
+00:01 +76: C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart: ProjectMemberModel creates with optional fields
+00:01 +77: C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart: ProjectMemberModel serializes to JSON correctly
+00:01 +78: C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart: ProjectMemberModel deserializes from JSON correctly
+00:01 +79: C:/projects/termpaper/Kaizen/test/unit/projects/project_member_model_test.dart: ProjectMemberModel copyWith works correctly
+00:01 +80: C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart: ProjectModel creates with required fields
+00:01 +81: C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart: ProjectModel serializes to JSON correctly
+00:01 +82: C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart: ProjectModel deserializes from JSON correctly
+00:01 +83: C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart: ProjectModel copyWith works correctly
+00:01 +84: C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart: ProjectModel handles members list
+00:01 +85: C:/projects/termpaper/Kaizen/test/unit/projects/project_model_test.dart: ProjectMode has correct values
+00:01 +86: C:/projects/termpaper/Kaizen/test/unit/role_casing_test.dart: casing variations for Product Owner
+[PermissionHelper] canManageTask: mode=work, role=Product Owner → true
+[PermissionHelper] canManageTask: mode=work, role=product owner → true
+[PermissionHelper] canManageTask: mode=work, role=productOwner → true
+[PermissionHelper] canManageTask: mode=work, role=product_owner → true
+00:01 +87: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: suggestAssignee returns null when no members
+00:01 +88: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: suggestAssignee returns the least-loaded member
+00:01 +89: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: suggestAssignee prefers role-matching member for UI task
+00:01 +90: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: suggestAssignee prefers scrum master for management task
+00:01 +91: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: suggestAssignee prefers product owner for requirements task
+00:01 +92: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: suggestAssignee weighs in-progress tasks more than to-do
+00:01 +93: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: suggestAssignee ignores done tasks in workload
+00:01 +94: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: calculateVelocity returns default 10 when no completed sprints
+00:01 +95: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: calculateVelocity calculates average points from completed sprints
+00:01 +96: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: calculateVelocity only counts done tasks
+00:01 +97: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: calculateVelocity takes only last 3 sprints
+00:01 +98: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: suggestSprintBacklog returns empty when backlog is empty
+00:01 +99: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: suggestSprintBacklog fills sprint up to velocity
+00:01 +100: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: suggestSprintBacklog prioritizes high priority tasks
+00:01 +101: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: suggestSprintBacklog skips unestimated tasks
+00:01 +102: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: suggestSprintBacklog does not exceed velocity
+00:01 +103: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: estimateStoryPoints returns 1 for simple tasks
+00:01 +104: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: estimateStoryPoints returns higher points for complex tasks
+00:01 +105: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: estimateStoryPoints returns medium points for UI tasks
+00:01 +106: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: estimateStoryPoints length factor increases complexity
+00:01 +107: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: needsAttention returns true for old high-priority todo task
+00:01 +108: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: needsAttention returns false for medium priority task
+00:01 +109: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: needsAttention returns false for in-progress task
+00:01 +110: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: needsAttention returns false for recent high-priority task
+00:02 +111: C:/projects/termpaper/Kaizen/test/unit/smart_intelligence_service_test.dart: needsAttention returns false for done task
+00:02 +112: C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart: SprintModel creates with required fields
+00:02 +113: C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart: SprintModel serializes to JSON correctly
+00:02 +114: C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart: SprintModel deserializes from JSON correctly
+00:02 +115: C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart: SprintModel durationDays calculates duration correctly
+00:02 +116: C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart: SprintModel remainingDays returns 0 for past sprint
+00:02 +117: C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart: SprintModel remainingDays returns positive for future end date
+00:02 +118: C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart: SprintModel isActive returns true when status is active
+00:02 +119: C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart: SprintModel isActive returns false when status is planning
+00:02 +120: C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart: SprintModel isCompleted returns true when status is completed
+00:02 +121: C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart: SprintModel isCompleted returns false when status is active
+00:02 +122: C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart: SprintModel copyWith works correctly
+00:02 +123: C:/projects/termpaper/Kaizen/test/unit/sprints/sprint_model_test.dart: SprintStatus has correct values
+00:02 +124: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension capitalize capitalizes first letter
+00:02 +125: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension capitalize returns empty string for empty input
+00:02 +126: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension capitalize handles single character
+00:02 +127: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension capitalize handles already capitalized
+00:02 +128: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension capitalizeWords capitalizes each word
+00:02 +129: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension capitalizeWords handles single word
+00:02 +130: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension initials returns initials for two words
+00:02 +131: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension initials returns single initial for one word
+00:02 +132: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension initials returns empty string for empty input
+00:02 +133: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension initials returns uppercase initials
+00:02 +134: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension isValidEmail returns true for valid email
+00:02 +135: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension isValidEmail returns false for invalid email
+00:02 +136: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension truncate truncates long string
+00:02 +137: C:/projects/termpaper/Kaizen/test/unit/string_extension_test.dart: StringExtension truncate does not truncate short string
+00:02 +138: C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart: CommentModel creates with required fields
+00:02 +139: C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart: CommentModel creates with optional photo URL
+00:02 +140: C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart: CommentModel serializes to JSON correctly
+00:02 +141: C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart: CommentModel deserializes from JSON correctly
+00:02 +142: C:/projects/termpaper/Kaizen/test/unit/tasks/comment_model_test.dart: CommentModel copyWith works correctly
+00:02 +143: C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart: TaskModel creates with required fields
+00:03 +144: C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart: TaskModel creates with all fields
+00:03 +145: C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart: TaskModel serializes to JSON correctly
+00:03 +146: C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart: TaskModel deserializes from JSON correctly
+00:03 +147: C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart: TaskModel copyWith works correctly
+00:03 +148: C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart: TaskPriority has correct values
+00:03 +149: C:/projects/termpaper/Kaizen/test/unit/tasks/task_model_test.dart: TaskStatus has correct values
+00:03 +150: C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart: UserModel creates a normal user model
+00:03 +151: C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart: UserModel creates a scrum team user model
+00:03 +152: C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart: UserModel serializes to JSON correctly
+00:03 +153: C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart: UserModel deserializes from JSON correctly
+00:03 +154: C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart: UserModel scrum role serializes correctly
+00:03 +155: C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart: UserModel default projectIds is empty list
+00:03 +156: C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart: UserModel lastLoginAt is nullable
+00:03 +157: C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart: UserModel copyWith works correctly
+00:03 +158: C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart: UserType has correct values
+00:03 +159: C:/projects/termpaper/Kaizen/test/unit/user_model_test.dart: ScrumRole has correct values
+00:03 +160: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators email returns error when email is null
+00:03 +161: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators email returns error when email is empty
+00:03 +162: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators email returns error when email is invalid
+00:03 +163: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators email returns null when email is valid
+00:03 +164: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators password returns error when password is null
+00:03 +165: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators password returns error when password is empty
+00:03 +166: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators password returns error when password is too short
+00:03 +167: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators password returns null when password is valid
+00:03 +168: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators confirmPassword returns error when passwords do not match
+00:03 +169: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators confirmPassword returns error when confirm password is empty
+00:03 +170: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators confirmPassword returns null when passwords match
+00:03 +171: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators name returns error when name is null
+00:03 +172: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators name returns error when name is empty
+00:03 +173: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators name returns error when name is too short
+00:03 +174: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators name returns null when name is valid
+00:03 +175: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators surname returns error when surname is null
+00:03 +176: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators surname returns error when surname is too short
+00:03 +177: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators surname returns null when surname is valid
+00:03 +178: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators required returns error when value is null
+00:03 +179: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators required returns error when value is empty
+00:03 +180: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators required returns null when value is provided
+00:03 +181: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators projectTitle returns error when title is too short
+00:03 +182: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators projectTitle returns null when title is valid
+00:03 +183: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators taskTitle returns error when title is empty
+00:03 +184: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators taskTitle returns null when title is valid
+00:03 +185: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators sprintTitle returns error when title is empty
+00:03 +186: C:/projects/termpaper/Kaizen/test/unit/validators_test.dart: Validators sprintTitle returns null when title is valid
+00:03 +187: C:/projects/termpaper/Kaizen/test/widget/auth/choose_registration_screen_test.dart: ChooseRegistrationScreen renders title and subtitle
+00:04 +188: C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart: LoginScreen renders login form elements
+00:04 +189: C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart: LoginScreen renders login form elements
+00:04 +190: C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart: LoginScreen renders login form elements
+00:04 +191: C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart: LoginScreen renders login form elements
+00:04 +192: C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart: LoginScreen renders login form elements
+00:04 +193: C:/projects/termpaper/Kaizen/test/widget/auth/login_screen_test.dart: LoginScreen renders login form elements
+00:05 +194: C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart: RegisterNormalScreen renders all form fields
+00:05 +195: C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart: RegisterNormalScreen renders all form fields
+00:05 +196: C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart: RegisterNormalScreen renders all form fields
+00:05 +197: C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart: RegisterScrumScreen renders all form fields
+00:06 +198: C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart: RegisterScrumScreen renders all form fields
+00:06 +199: C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart: RegisterScrumScreen renders all form fields
+00:06 +200: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen renders title and description
+00:06 +201: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen renders title and description
+00:06 +202: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen renders title and description
+00:06 +203: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen renders title and description
+00:06 +204: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen renders title and description
+00:06 +205: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen renders title and description
+00:06 +206: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen renders title and description
+00:06 +207: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen renders title and description
+00:07 +208: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen renders title and description
+00:07 +209: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen renders title and description
+00:07 +210: C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart: RegisterNormalScreen validates password mismatch
+00:07 +211: C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart: RegisterNormalScreen validates password mismatch
+00:07 +212: C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart: RegisterScrumScreen validates empty fields on submit
+00:07 +213: C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart: RegisterScrumScreen validates empty fields on submit
+00:07 +214: C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart: RegisterScrumScreen validates empty fields on submit
+00:07 +215: C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart: RegisterNormalScreen has person and lock icons
+00:07 +216: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen validates empty email
+00:07 +217: C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart: RegisterScrumScreen has groups icon in header
+00:07 +218: C:/projects/termpaper/Kaizen/test/widget/auth/register_normal_screen_test.dart: RegisterNormalScreen toggles password visibility
+00:07 +219: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen validates invalid email format
+00:08 +220: C:/projects/termpaper/Kaizen/test/widget/auth/register_scrum_screen_test.dart: RegisterScrumScreen shows subtitle text
+00:08 +221: C:/projects/termpaper/Kaizen/test/widget/auth/reset_password_screen_test.dart: ResetPasswordScreen has lock reset icon
+00:08 +222: C:/projects/termpaper/Kaizen/test/widget/core/custom_button_test.dart: CustomButton displays text
+00:09 +223: C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart: CustomTextField displays label and hint
+00:09 +224: C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart: CustomTextField displays label and hint
+00:09 +225: C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart: CustomTextField displays label and hint
+00:09 +226: C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart: CustomTextField displays label and hint
+00:09 +227: C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart: CustomTextField displays label and hint
+00:09 +228: C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart: CustomTextField displays label and hint
+00:09 +229: C:/projects/termpaper/Kaizen/test/widget/core/custom_text_field_test.dart: CustomTextField displays label and hint
+00:09 +230: C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart: CreateProjectScreen renders title and description fields
+00:09 +231: C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart: CreateProjectScreen renders title and description fields
+00:09 +232: C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart: CreateProjectScreen renders title and description fields
+00:09 +233: C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart: CreateProjectScreen renders title and description fields
+00:09 +234: C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart: CreateProjectScreen renders title and description fields
+00:09 +235: C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart: CreateProjectScreen renders title and description fields
+00:10 +236: C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart: CreateProjectScreen renders title and description fields
+00:10 +237: C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart: CreateProjectScreen renders title and description fields
+00:10 +238: C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart: ProjectsScreen shows empty state when no projects
+[ProjectsScreen] User loaded: uid=test-uid, userType=normal, scrumRole=null, email=test@example.com
+[PermissionHelper] canCreateProject: userType=normal, scrumRole=null → true
+[ProjectsScreen] canCreateProject=true
+[PermissionHelper] canCreateProject: userType=normal, scrumRole=null → true
+00:10 +239: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog renders dialog with all fields
+00:10 +240: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog renders dialog with all fields
+00:10 +241: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog renders dialog with all fields
+00:10 +241: C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart: ProjectsScreen shows My Projects title
+[ProjectsScreen] User loaded: uid=test-uid, userType=normal, scrumRole=null, email=test@example.com
+[PermissionHelper] canCreateProject: userType=normal, scrumRole=null → true
+[ProjectsScreen] canCreateProject=true
+[PermissionHelper] canCreateProject: userType=normal, scrumRole=null → true
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 0 widgets with text "My Projects": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart:78:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1059:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart line 78
+The test description was:
+  shows My Projects title
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +241 -1: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog renders dialog with all fields
+00:10 +241 -1: C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart: ProjectsScreen shows My Projects title [E]
+  Test failed. See exception logs above.
+  The test description was: shows My Projects title
+  
+00:10 +242 -1: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog renders dialog with all fields
+00:10 +242 -1: C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart: ProjectsScreen shows project in list
+[ProjectsScreen] User loaded: uid=test-uid, userType=normal, scrumRole=null, email=test@example.com
+[PermissionHelper] canCreateProject: userType=normal, scrumRole=null → true
+[ProjectsScreen] canCreateProject=true
+[PermissionHelper] canCreateProject: userType=normal, scrumRole=null → true
+00:10 +243 -1: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog renders dialog with all fields
+00:10 +243 -1: C:/projects/termpaper/Kaizen/test/widget/projects/projects_screen_test.dart: ProjectsScreen shows multiple projects
+[ProjectsScreen] User loaded: uid=test-uid, userType=normal, scrumRole=null, email=test@example.com
+[PermissionHelper] canCreateProject: userType=normal, scrumRole=null → true
+[ProjectsScreen] canCreateProject=true
+[PermissionHelper] canCreateProject: userType=normal, scrumRole=null → true
+00:10 +244 -1: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog renders dialog with all fields
+00:11 +245 -1: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog renders dialog with all fields
+00:11 +246 -1: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog renders dialog with all fields
+00:11 +247 -1: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog renders dialog with all fields
+00:11 +248 -1: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog renders dialog with all fields
+00:11 +249 -1: C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart: CreateProjectScreen removes invite email chip
+00:11 +250 -1: C:/projects/termpaper/Kaizen/test/widget/projects/create_project_screen_test.dart: CreateProjectScreen removes invite email chip
+00:11 +251 -1: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog has cancel and create buttons
+00:11 +252 -1: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog has cancel and create buttons
+00:11 +253 -1: C:/projects/termpaper/Kaizen/test/widget/tasks/create_task_dialog_test.dart: CreateTaskDialog priority dropdown has all options
+00:12 +254 -1: Some tests failed.
